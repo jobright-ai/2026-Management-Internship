@@ -57,12 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Sporting Kansas City](http://www.sportingkc.com)** | **[Stadium & Events Operations Intern - Spring 2027](https://jobright.ai/jobs/info/6b0fb46130338aab090acc3d?utm_campaign=1050&utm_source=git)** | Kansas City, KS, United States | On Site | Dec 01 |
+| **[EASTEAM](easteamny.com)** | **[Executive Assistant](https://jobright.ai/jobs/info/6b0fb1074b9d4901f11d6080?utm_campaign=1050&utm_source=git)** | United States | Remote | Dec 01 |
 | **[Enterprise Mobility](https://www.enterprisemobility.com/)** | **[Summer 2027 Management Trainee Intern](https://jobright.ai/jobs/info/6b0f8dd55f38f8f66eaa207e?utm_campaign=1050&utm_source=git)** | South Charlotte, Charlotte, NC, United States | On Site | Dec 01 |
 | ↳ | **[Summer 2027 Management Trainee Internship](https://jobright.ai/jobs/info/6b0f8dc17f9bce3d56c5b69f?utm_campaign=1050&utm_source=git)** | Greensburg, PA, United States | On Site | Dec 01 |
 | **[Servco Pacific Inc.](http://www.servco.com)** | **[2027 Summer Intern - Auto Retail Business Process, Data & Technology](https://jobright.ai/jobs/info/6b04ae582d88b678f1178ae4?utm_campaign=1050&utm_source=git)** | Honolulu, HI, United States | On Site | Dec 01 |
 | **[Foodbuy USA](http://www.foodbuy.com)** | **[Operations Intern, Canteen / Minneapolis, MN](https://jobright.ai/jobs/info/6aea67c44f991d64376cdc94?utm_campaign=1050&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 01 |
-| **[Klick](https://www.klick.com)** | **[Pitch Coordinator, Summer 2027](https://jobright.ai/jobs/info/6b0f854aa82a4233599bbbdf?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 01 |
-| ↳ | **[Project Coordinator, Summer 2027](https://jobright.ai/jobs/info/6b0f854a7f9bce3d56c5afb7?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 01 |
+| **[Klick](https://www.klick.com)** | **[Project Coordinator, Summer 2027](https://jobright.ai/jobs/info/6b0f854a7f9bce3d56c5afb7?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 01 |
+| ↳ | **[Pitch Coordinator, Summer 2027](https://jobright.ai/jobs/info/6b0f854aa82a4233599bbbdf?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 01 |
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Strategic Planning MBA Intern (Houston or Muncie)](https://jobright.ai/jobs/info/6b0f81824b9d4901f11d508a?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 01 |
 | **[Tektronix](http://www.tek.com)** | **[Supply Chain Commodity Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0f78bc4b9d4901f11d4a99?utm_campaign=1050&utm_source=git)** | Beaverton, OR, United States | On Site | Dec 01 |
 | **[Esri](https://www.esri.com)** | **[Professional Services Internship - Business Operations](https://jobright.ai/jobs/info/6b0f7858a4a88ed18814c9ec?utm_campaign=1050&utm_source=git)** | Redlands, CA, United States | On Site | Dec 01 |
@@ -130,31 +132,29 @@ For a complete list, click the following sortable link below:
 | **[Howden](http://www.howdengroup.com)** | **[Operations Intern](https://jobright.ai/jobs/info/6af789e241166cab7564c988?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 01 |
 | **[Senra Systems](https://senrasystems.us/)** | **[Emerging Talent - Supply Chain Operations Intern 2027](https://jobright.ai/jobs/info/6b0f1cb88da39f9dd1b961c4?utm_campaign=1050&utm_source=git)** | Cypress, CA, United States | On Site | Dec 01 |
 | **[Lakefront Biotherapeutics](https://www.lakefrontbio.com)** | **[Intern, Corporate Strategy](https://jobright.ai/jobs/info/6b0496ab13646880439e33c7?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
-| **[MAHLE](https://www.mahle.com)** | **[Logistics Intern](https://jobright.ai/jobs/info/6b09eb455f0c27a3a3ced432?utm_campaign=1050&utm_source=git)** | Murfreesboro, TN, United States | On Site | Dec 01 |
-| ↳ | **[Logistics Intern Job Details / MAHLE](https://jobright.ai/jobs/info/6b0e50a17e6652edfa949f46?utm_campaign=1050&utm_source=git)** | Murfreesboro, TN, United States | On Site | Dec 01 |
+| **[MAHLE](https://www.mahle.com)** | **[Logistics Intern Job Details / MAHLE](https://jobright.ai/jobs/info/6b0e50a17e6652edfa949f46?utm_campaign=1050&utm_source=git)** | Murfreesboro, TN, United States | On Site | Dec 01 |
+| ↳ | **[Logistics Intern](https://jobright.ai/jobs/info/6b09eb455f0c27a3a3ced432?utm_campaign=1050&utm_source=git)** | Murfreesboro, TN, United States | On Site | Dec 01 |
 | **[Nintendo](http://nintendo.com)** | **[Intern - IT Project Manager](https://jobright.ai/jobs/info/6b0f1af78da39f9dd1b960f2?utm_campaign=1050&utm_source=git)** | Redmond, WA, United States | On Site | Dec 01 |
-| **[Transwestern](https://transwestern.com)** | **[Commercial Property Management Summer Intern](https://jobright.ai/jobs/info/6b0f12989494bbeafd9b0174?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 01 |
+| **[Transwestern](https://transwestern.com)** | **[Commercial Property Management Summer Intern](https://jobright.ai/jobs/info/6b0f12708da39f9dd1b959e2?utm_campaign=1050&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 01 |
 | ↳ | **[Commercial Property Management Summer Intern](https://jobright.ai/jobs/info/6b0f126e8da39f9dd1b959df?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
-| ↳ | **[Commercial Property Management Summer Intern](https://jobright.ai/jobs/info/6b0f12708da39f9dd1b959e2?utm_campaign=1050&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 01 |
+| ↳ | **[Commercial Property Management Summer Intern](https://jobright.ai/jobs/info/6b0f12989494bbeafd9b0174?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 01 |
 | **[Clark Builders](https://www.clarkbuilders.com)** | **[Project Coordinator Intern](https://jobright.ai/jobs/info/6af253148cbcfef4a59db9a7?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 01 |
-| **[Imagine Ink Studio](www.imagineinkstudio.com)** | **[Executive Assistant & Studio Operations Intern](https://jobright.ai/jobs/info/6b0f0f57ee8438c63c018121?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 01 |
 | **[Kenworth Truck Co.](http://www.kenworth.com/)** | **[Summer 2027 - Program Management Intern Job Details / PACCAR](https://jobright.ai/jobs/info/6aff272b1c42ea8f6b9fd9df?utm_campaign=1050&utm_source=git)** | Kirkland, WA, United States | On Site | Dec 01 |
 | **[Republic Finance](http://republicfinance.com/)** | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0f0759b92357529f9201fe?utm_campaign=1050&utm_source=git)** | Pikeville, KY, United States | On Site | Dec 01 |
 | ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0f072a7e6652edfa94e02b?utm_campaign=1050&utm_source=git)** | Meridian, MS, United States | On Site | Dec 01 |
 | **[Hut 8](https://hut8.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b0ef6f89494bbeafd9aeed1?utm_campaign=1050&utm_source=git)** | Miami, FL, United States | On Site | Dec 01 |
 | **[Kiva](http://kiva.org)** | **[Review and Translation Program Project Manager Intern](https://jobright.ai/jobs/info/6af22dad1116f6f0a0766f22?utm_campaign=1050&utm_source=git)** | United States | Remote | Dec 01 |
 | **[Baker Tilly](https://www.bakertilly.global/)** | **[FY28 Business Risk Intern (Life Sciences) - Summer 2027](https://jobright.ai/jobs/info/6b0f0f10ee8438c63c0180ed?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
-| **[Republic Finance](http://republicfinance.com/)** | **[Branch Operations Intern](https://jobright.ai/jobs/info/6aee3ee5e0c9de7b05f8ce4e?utm_campaign=1050&utm_source=git)** | Marrero, LA, United States | On Site | Dec 01 |
+| **[Republic Finance](http://republicfinance.com/)** | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae4c634d7424a2a828e8628?utm_campaign=1050&utm_source=git)** | Onalaska, WI, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae8f0b2fb2cd420ace6a52a?utm_campaign=1050&utm_source=git)** | Gallatin, TN, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a790dcf7f64923b623e?utm_campaign=1050&utm_source=git)** | Matthews, NC, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a980dcf7f64923b6241?utm_campaign=1050&utm_source=git)** | Asheville, NC, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a79dd884ad2cc58f2e6?utm_campaign=1050&utm_source=git)** | Bluffton, SC, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6aece1a83967d67f635a08a9?utm_campaign=1050&utm_source=git)** | Bossier City, LA, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae252236679108488c49efc?utm_campaign=1050&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern (Bilingual Preferred)](https://jobright.ai/jobs/info/6af2607162fb9f5fcd8973c3?utm_campaign=1050&utm_source=git)** | Odessa, TX, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae145bbde23f466ec8bdb35?utm_campaign=1050&utm_source=git)** | Eau Claire, WI, United States | On Site | Dec 01 |
 | ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af7864e824228640064632d?utm_campaign=1050&utm_source=git)** | College Station, TX, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af61e7d323c531f31e2fff6?utm_campaign=1050&utm_source=git)** | Slidell, LA, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b07268320135524ca72a378?utm_campaign=1050&utm_source=git)** | Cedar Hill, TX, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b072644fbcb892eea5e0bf9?utm_campaign=1050&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0725fd08b131a5c6578220?utm_campaign=1050&utm_source=git)** | Bedford, TX, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af4c7503a9a26aee70a06f2?utm_campaign=1050&utm_source=git)** | Hoover, AL, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0631043e56157448ed436a?utm_campaign=1050&utm_source=git)** | Humble, TX, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a82aaf0c31c7c970eb7?utm_campaign=1050&utm_source=git)** | Statesville, NC, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae8f0b6a2a252e21942b00f?utm_campaign=1050&utm_source=git)** | Madison, TN, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6aed18c6465e3d2371384736?utm_campaign=1050&utm_source=git)** | Corpus Christi, TX, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6aea49384f991d64376cc9aa?utm_campaign=1050&utm_source=git)** | Shreveport, LA, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b007bb2dfa58e4c244db91f?utm_campaign=1050&utm_source=git)** | Port St. Lucie, FL, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a93aaf0c31c7c970ec1?utm_campaign=1050&utm_source=git)** | Greer, SC, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6afc7e2a755d7cdf65800dd2?utm_campaign=1050&utm_source=git)** | Corinth, MS, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
