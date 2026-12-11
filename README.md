@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The Venetian Resort Las Vegas](https://www.venetianlasvegas.com)** | **[Intern - Strategy and FP&A](https://jobright.ai/jobs/info/6b1b336362673928271bcd2f?utm_campaign=1050&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 10 |
+| **[Schaeffler](https://www.schaeffler.us)** | **[Co-Op/Intern - Logistics - Automotive (May 2027; 8 - 16 months)](https://jobright.ai/jobs/info/6b1b32dd1cfd1407e7fe159a?utm_campaign=1050&utm_source=git)** | Stratford, ON, Canada | On Site | Dec 10 |
 | **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer intern 2027 - Sustainability](https://jobright.ai/jobs/info/6b1b2aa649662caa721b0757?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
 | ↳ | **[Summer Intern 2027 - Operations Support Services (Toronto Office)](https://jobright.ai/jobs/info/6b1b2a9049662caa721b073f?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
 | ↳ | **[Summer Intern 2027 - Value Delivery Office](https://jobright.ai/jobs/info/6b1b2a7c1cfd1407e7fe118f?utm_campaign=1050&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Hybrid | Dec 10 |
@@ -82,8 +84,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Construction Project Manager Intern or Co-Op (Summer 2027)](https://jobright.ai/jobs/info/6a8d9486a5639a48103263c4?utm_campaign=1050&utm_source=git)** | Columbia, MD, United States | On Site | Dec 10 |
 | **[Johns Hopkins Medicine](https://www.hopkinsmedicine.org/)** | **[Spec Administrative Intern UGRD Y3](https://jobright.ai/jobs/info/6b1a2fe318e1c1bd2ce4c019?utm_campaign=1050&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 10 |
 | **[Spencer's](http://www.spencersonline.com/)** | **[Inventory Control Summer Internship](https://jobright.ai/jobs/info/6b1aefe5c431073053252f6b?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 10 |
-| **[Mercury Systems](http://www.mrcy.com)** | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc0554b23c6fb2b81a4adb?utm_campaign=1050&utm_source=git)** | Hudson, NH, United States | On Site | Dec 10 |
-| ↳ | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc6c8373339662c7724070?utm_campaign=1050&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 10 |
+| **[Mercury Systems](http://www.mrcy.com)** | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc05647119e56191ceae08?utm_campaign=1050&utm_source=git)** | Hudson, NH, United States | On Site | Dec 10 |
+| ↳ | **[2027 Operations Intern](https://jobright.ai/jobs/info/6aa9ef153387a3d9b67d80e3?utm_campaign=1050&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 10 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Innovation Hub](https://jobright.ai/jobs/info/6b1ace2b8bc4b81ca059cb0a?utm_campaign=1050&utm_source=git)** | New York, NY, United States | Hybrid | Dec 10 |
 | **[Baker Group](http://thebakergroup.com)** | **[Intern - 2027](https://jobright.ai/jobs/info/6adb0b0c91f93f4b05716360?utm_campaign=1050&utm_source=git)** | Ankeny, IA, United States | On Site | Dec 10 |
 | **[Royal Electric Company](https://www.royalelect.com/)** | **[Project Management Internship - Summer 2027](https://jobright.ai/jobs/info/6a99a8f8138838706058f79a?utm_campaign=1050&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 10 |
@@ -104,8 +106,8 @@ For a complete list, click the following sortable link below:
 | **[Major League Baseball (MLB)](https://www.mlb.com)** | **[Intern, Operations](https://jobright.ai/jobs/info/6b1ade2c33da2cbc90ec378f?utm_campaign=1050&utm_source=git)** | Vero Beach, FL, United States | On Site | Dec 10 |
 | **[ARCO Design/Build](http://arcodb.com)** | **[Construction Project Manager Intern or Co-Op (Summer 2027)](https://jobright.ai/jobs/info/6a8d9489d34f700f87fd49e8?utm_campaign=1050&utm_source=git)** | White Plains, NY, United States | On Site | Dec 10 |
 | **[Kroger](https://www.thekrogerco.com/)** | **[Summer 2027 Enterprise Sourcing Intern](https://jobright.ai/jobs/info/6b1ad3efcff1146cbfb47a3c?utm_campaign=1050&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 10 |
-| **[HII](https://hii.com)** | **[ADMINISTRATIVE SUPPORT SKILLBRIDGE INTERN (PLANT OPERATIONS Job Details / Huntington Ingalls](https://jobright.ai/jobs/info/6aee0a8bcaf8e660b87da0be?utm_campaign=1050&utm_source=git)** | Newport News, VA, United States | On Site | Dec 10 |
-| ↳ | **[ADMINISTRATIVE SUPPORT SKILLBRIDGE INTERN (PLANT OPERATIONS](https://jobright.ai/jobs/info/6af54c2e3a9a26aee70a40dc?utm_campaign=1050&utm_source=git)** | Newport News, VA, United States | On Site | Dec 10 |
+| **[HII](https://hii.com)** | **[ADMINISTRATIVE SUPPORT SKILLBRIDGE INTERN (PLANT OPERATIONS](https://jobright.ai/jobs/info/6af54c2e3a9a26aee70a40dc?utm_campaign=1050&utm_source=git)** | Newport News, VA, United States | On Site | Dec 10 |
+| ↳ | **[ADMINISTRATIVE SUPPORT SKILLBRIDGE INTERN (PLANT OPERATIONS Job Details / Huntington Ingalls](https://jobright.ai/jobs/info/6aee0a8bcaf8e660b87da0be?utm_campaign=1050&utm_source=git)** | Newport News, VA, United States | On Site | Dec 10 |
 | **[CNH](http://www.cnhindustrial.com)** | **[Operations Management Intern](https://jobright.ai/jobs/info/6aa496aef7baf881567cf507?utm_campaign=1050&utm_source=git)** | Lebanon, IN, United States | On Site | Dec 10 |
 | **[Colson Group](https://colsongroup.com/)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b1ada5b33da2cbc90ec35f8?utm_campaign=1050&utm_source=git)** | Jonesboro, AR, United States | On Site | Dec 10 |
 | **[Orion Services Group](https://orionservicesgroup.com/)** | **[CI Operations Intern - 2027](https://jobright.ai/jobs/info/6afe0a760324c008a17e3bcf?utm_campaign=1050&utm_source=git)** | Boulder, CO, United States | On Site | Dec 10 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Bumble Bee Foods](http://www.bumblebee.com/)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af5fb3fa4a5218a07e81e3e?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 10 |
 | **[Menards](https://www.menards.com)** | **[Management Internship](https://jobright.ai/jobs/info/6b1aa518e958dcd03488422d?utm_campaign=1050&utm_source=git)** | Muskegon, MI, United States | On Site | Dec 10 |
 | **[Genmab](https://www.genmab.com)** | **[Medical Affairs: Strategy and Operations Intern](https://jobright.ai/jobs/info/6ae0ef2d829a3bada15f8aeb?utm_campaign=1050&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 10 |
-| **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ac82301a444ac5d36f87d9e?utm_campaign=1050&utm_source=git)** | North Aurora, IL, United States | On Site | Dec 10 |
-| ↳ | **[MBA Summer Associate Corporate Strategy](https://jobright.ai/jobs/info/6a9b1446fe45b8490f606c19?utm_campaign=1050&utm_source=git)** | Irving, TX, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
