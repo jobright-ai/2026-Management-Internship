@@ -58,8 +58,8 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[General Motors](https://www.gm.com)** | **[2027 Summer Intern - Warehouse Operations Intern](https://jobright.ai/jobs/info/6b1d8e60f37a0e9d31bf9a79?utm_campaign=1050&utm_source=git)** | Davison Road CCA Processing Center, United States | On Site | Dec 12 |
-| **[Tyson Foods](http://tysonfoods.com)** | **[Fleet Operations - Year Round Intern](https://jobright.ai/jobs/info/6b1c2a73f37a0e9d31bf6301?utm_campaign=1050&utm_source=git)** | Springdale, Arkansas, United States | On Site | Dec 12 |
-| ↳ | **[Fleet Operations - Year Round Intern](https://jobright.ai/jobs/info/6b1c38345ce7b69084d9cdb3?utm_campaign=1050&utm_source=git)** | Springdale, AR, United States | On Site | Dec 12 |
+| **[Tyson Foods](http://tysonfoods.com)** | **[Fleet Operations - Year Round Intern](https://jobright.ai/jobs/info/6b1c38345ce7b69084d9cdb3?utm_campaign=1050&utm_source=git)** | Springdale, AR, United States | On Site | Dec 12 |
+| ↳ | **[Fleet Operations - Year Round Intern](https://jobright.ai/jobs/info/6b1c2a73f37a0e9d31bf6301?utm_campaign=1050&utm_source=git)** | Springdale, Arkansas, United States | On Site | Dec 12 |
 | **[Road Ally Corporation](https://roadally.co)** | **[Operations Management Intern](https://jobright.ai/jobs/info/6b1dda6f8765b02ed79b9cdb?utm_campaign=1050&utm_source=git)** | Winnipeg, MB, Canada | Hybrid | Dec 12 |
 | **[TikTok](https://www.tiktok.com)** | **[Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start](https://jobright.ai/jobs/info/6b1da8382e69ff207dfbdd27?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Mariner Finance](http://www.marinerfinance.com)** | **[Project Management Intern - Spring 2027](https://jobright.ai/jobs/info/6b1da57e8765b02ed79b9904?utm_campaign=1050&utm_source=git)** | Nottingham, MD, United States | On Site | Dec 12 |
@@ -67,8 +67,8 @@ For a complete list, click the following sortable link below:
 | **[Bombardier](https://www.bombardier.com/en/aerospace.html)** | **[Intern, Logistics (Winter 2027)](https://jobright.ai/jobs/info/6acdf2a4ab6cf97cf137b946?utm_campaign=1050&utm_source=git)** | Dorval, QC, Canada | Hybrid | Dec 12 |
 | ↳ | **[Intern, Supply Chain (Hardware and Electrical) (Winter 2027)](https://jobright.ai/jobs/info/6ac95619fe8f33a85d50380d?utm_campaign=1050&utm_source=git)** | Dorval, QC, Canada | Hybrid | Dec 12 |
 | ↳ | **[Intern, Supply Chain (New Product Introduction and New Product Development) (Winter 2027)](https://jobright.ai/jobs/info/6ac8034b51a1b3e4219efefd?utm_campaign=1050&utm_source=git)** | Dorval, QC, Canada | Hybrid | Dec 12 |
-| **[L3Harris Technologies](https://www.l3harris.com)** | **[(DoW SkillBridge), Specialist, Program Management 1](https://jobright.ai/jobs/info/6b11e6abd9699dd7c0d8fe81?utm_campaign=1050&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 12 |
-| ↳ | **[(DoW SkillBridge), Specialist, Program Management 1 Job Details / L3HHCM20](https://jobright.ai/jobs/info/6b140b2b05340fd786c522af?utm_campaign=1050&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 12 |
+| **[L3Harris Technologies](https://www.l3harris.com)** | **[(DoW SkillBridge), Specialist, Program Management 1 Job Details / L3HHCM20](https://jobright.ai/jobs/info/6b140b2b05340fd786c522af?utm_campaign=1050&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 12 |
+| ↳ | **[(DoW SkillBridge), Specialist, Program Management 1](https://jobright.ai/jobs/info/6b11e6abd9699dd7c0d8fe81?utm_campaign=1050&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 12 |
 | **[Ace Hardware Corporation](http://www.acehardware.com/)** | **[2027 Supply Chain Process Intern](https://jobright.ai/jobs/info/6b00761a0f536e0ba7274005?utm_campaign=1050&utm_source=git)** | Jefferson, GA, United States | On Site | Dec 12 |
 | **[Schreiber Foods](https://www.schreiberfoods.com/en-us)** | **[Innovation Intern - Year Round - Green Bay , WI](https://jobright.ai/jobs/info/6aab016dc85610f4a4842fad?utm_campaign=1050&utm_source=git)** | Green Bay, WI, United States | Hybrid | Dec 12 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Facilities Project Management Intern III, (Onsite) Summer 2027](https://jobright.ai/jobs/info/6b1a852c5eb9f35750a960a1?utm_campaign=1050&utm_source=git)** | Nashua, NH, United States | On Site | Dec 12 |
@@ -95,17 +95,17 @@ For a complete list, click the following sortable link below:
 | **[Enterprise Mobility](http://www.enterpriseholdings.com)** | **[Summer 2027 Management Trainee Intern - Harrisburg](https://jobright.ai/jobs/info/6aad6ffd0ebc8fb2313e9890?utm_campaign=1050&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 12 |
 | **[Boomerang Air Charter](https://flyboomerang.com)** | **[Part-Time Flight Operations / Administrative Support (Intern or Entry Level)](https://jobright.ai/jobs/info/6b1d8f728765b02ed79b97e6?utm_campaign=1050&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 12 |
 | **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Construction Intern St. George](https://jobright.ai/jobs/info/6b11ceada7230599b17dc9cf?utm_campaign=1050&utm_source=git)** | Washington, UT, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac75835316e89f61e8af62a?utm_campaign=1050&utm_source=git)** | Akron, OH, United States | On Site | Dec 12 |
 | ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6aeba631a0b134121d99cd7e?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac941dec3a8af9c54a09e88?utm_campaign=1050&utm_source=git)** | Panama City, Florida, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab4b29c6ee03b57e1d43c45?utm_campaign=1050&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ad9bbc8e4b94611ab856e5e?utm_campaign=1050&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab4b291836baa4813197d3a?utm_campaign=1050&utm_source=git)** | Akron, OH, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6afc705429e5a8844e6585a3?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern - Fort Worth South](https://jobright.ai/jobs/info/6ab6de6262bb1fbd451dc455?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern - Fort Worth South](https://jobright.ai/jobs/info/6ac2ec5d372c01f6cd7305ed?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6b00f6feaf6fea8c089b5bba?utm_campaign=1050&utm_source=git)** | Panama City, Florida, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6c11ed85922de20ce6ac4?utm_campaign=1050&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 12 |
 | ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ad11e9e18608b6f36f81a77?utm_campaign=1050&utm_source=git)** | Durham, North Carolina, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern - Fort Worth North](https://jobright.ai/jobs/info/6ac2ec5a8ff3fb9b3bc80754?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 12 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ae29705eb7e8f715a60f1d6?utm_campaign=1050&utm_source=git)** | Davenport, FL, United States | On Site | Dec 12 |
 | ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ae4049dd7424a2a828e4c4f?utm_campaign=1050&utm_source=git)** | Orlando, Florida, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ad0115d12303667b98a1dbe?utm_campaign=1050&utm_source=git)** | Davenport, FL, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab4b29c6ee03b57e1d43c45?utm_campaign=1050&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern - Fort Worth North](https://jobright.ai/jobs/info/6ac2ec5a8ff3fb9b3bc80754?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 12 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6afc705429e5a8844e6585a3?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 12 |
 | **[Schreiber Foods](https://www.schreiberfoods.com/en-us)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6aa954713387a3d9b67d479a?utm_campaign=1050&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 12 |
 | **[Curtiss-Wright Corporation](https://curtisswright.com/home/default.aspx)** | **[Intern, Supply Chain & Operations](https://jobright.ai/jobs/info/6aaae97940807b73bd392b56?utm_campaign=1050&utm_source=git)** | Brecksville, OH, United States | On Site | Dec 12 |
 | **[Hilb Group](http://hilbgroup.com)** | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c0?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 12 |
@@ -152,9 +152,9 @@ For a complete list, click the following sortable link below:
 | **[SPX Technologies](http://www.spx.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af81f91cb5a5d4a77fc9ef9?utm_campaign=1050&utm_source=git)** | Brentwood, MO, United States | On Site | Dec 12 |
 | **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Replenishment Specialist Intern – Undergrad Internship – Corporate - Summer 2027 ](https://jobright.ai/jobs/info/6ac992cd48c3d015e4212a9b?utm_campaign=1050&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 12 |
 | **[Saab, Inc.](https://www.saab.com/markets/united-states)** | **[Co-Op, Supply Chain (Summer 2027)](https://jobright.ai/jobs/info/6b00c201e0dc96195928405a?utm_campaign=1050&utm_source=git)** | East Syracuse, NY, United States | On Site | Dec 12 |
-| **[JE Dunn Construction](http://www.jedunn.com)** | **[Campus Intern - All Midwest Locations (Except MN)](https://jobright.ai/jobs/info/6af8200086a9b19681af79eb?utm_campaign=1050&utm_source=git)** | Council Bluffs, IA, United States | On Site | Dec 12 |
-| ↳ | **[Campus Intern - Portland](https://jobright.ai/jobs/info/6a7cdbce77d5f033c4b9106f?utm_campaign=1050&utm_source=git)** | Beaverton, OR, United States | On Site | Dec 12 |
+| **[JE Dunn Construction](http://www.jedunn.com)** | **[Campus Intern - Phoenix](https://jobright.ai/jobs/info/6ac871bf6355f8776ff1517e?utm_campaign=1050&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 12 |
 | ↳ | **[Campus Intern - Santa Clara](https://jobright.ai/jobs/info/6b07f1fbaa59d5ea1da4fe40?utm_campaign=1050&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 12 |
-| ↳ | **[Campus Intern - Phoenix](https://jobright.ai/jobs/info/6ac871bf6355f8776ff1517e?utm_campaign=1050&utm_source=git)** | Tempe, AZ, United States | On Site | Dec 12 |
+| ↳ | **[Campus Intern - Portland](https://jobright.ai/jobs/info/6a7cdbce77d5f033c4b9106f?utm_campaign=1050&utm_source=git)** | Beaverton, OR, United States | On Site | Dec 12 |
 | ↳ | **[Campus Intern](https://jobright.ai/jobs/info/6adb1f065dc7953215a31268?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 12 |
+| ↳ | **[Campus Intern - Texas & Oklahoma Locations](https://jobright.ai/jobs/info/6b07f25aaa59d5ea1da4fe4d?utm_campaign=1050&utm_source=git)** | Austin, TX, United States | On Site | Dec 12 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
