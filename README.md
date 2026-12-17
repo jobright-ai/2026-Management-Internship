@@ -57,6 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Samet Corporation](https://www.sametcorp.com/)** | **[Summer 2027 Internship Program - Greenville](https://jobright.ai/jobs/info/6b23e57be1324869ae9fb601?utm_campaign=1050&utm_source=git)** | North Charleston, SC, United States | On Site | Dec 17 |
+| **[Mayo Clinic](https://www.mayoclinic.org)** | **[Intern - IT Supplier Management - Hybrid](https://jobright.ai/jobs/info/6b23e35ed32cd76f641e44f0?utm_campaign=1050&utm_source=git)** | Rochester, MN, United States | Hybrid | Dec 17 |
+| **[Enterprise Mobility](http://www.enterpriseholdings.com)** | **[Spring 2027 Management Trainee Intern Miami Lakes](https://jobright.ai/jobs/info/6ac69c2e372c01f6cd73e328?utm_campaign=1050&utm_source=git)** | Miami Lakes, FL, United States | On Site | Dec 17 |
+| ↳ | **[Spring 2027 Management Trainee Intern Sunrise](https://jobright.ai/jobs/info/6ac69cfa372c01f6cd73e398?utm_campaign=1050&utm_source=git)** | Davie, FL, United States | On Site | Dec 17 |
+| **[Mayo Clinic](https://www.mayoclinic.org)** | **[Intern - IT Supplier Management - Hybrid](https://jobright.ai/jobs/info/6b23dadb79cb96bfd8bee902?utm_campaign=1050&utm_source=git)** | Rochester, MN, United States | Hybrid | Dec 17 |
+| **[Aecon Group Inc.](http://www.aecon.com/)** | **[Jr. Project Coordinator Co-op ( May 2027) Job Details / Aecon](https://jobright.ai/jobs/info/6b0e556e7e6652edfa94a2ad?utm_campaign=1050&utm_source=git)** | Kincardine, ON, Canada | On Site | Dec 17 |
+| **[Mountaire Farms](http://www.mountaire.com)** | **[Live Operations Intern](https://jobright.ai/jobs/info/6a962749f28891320e86091d?utm_campaign=1050&utm_source=git)** | Selbyville, DE, United States | On Site | Dec 17 |
+| **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Program Management and Support Intern - Summer 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a96174ac8763a3a87ffe48c?utm_campaign=1050&utm_source=git)** | United States | Remote | Dec 17 |
 | **[Klyros Growth Solutions](https://www.linkedin.com/company/92936762)** | **[Project Management Intern](https://jobright.ai/jobs/info/6b23cadf155d4348d2e2a0d9?utm_campaign=1050&utm_source=git)** | Irvine, CA, United States | On Site | Dec 17 |
 | **[CACI International Inc](https://www.caci.com)** | **[Supply Chain Intern - Summer 2027](https://jobright.ai/jobs/info/6b22b819714c4b0694ced536?utm_campaign=1050&utm_source=git)** | 448 Florham Park, New Jersey, United States | On Site | Dec 17 |
 | **[Emory Healthcare](http://www.emoryhealthcare.org/)** | **[Emory Healthcare Administrative Undergrad Internship - Summer 2027](https://jobright.ai/jobs/info/6aea16531ba298c77776f475?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 17 |
@@ -70,8 +78,8 @@ For a complete list, click the following sortable link below:
 | **[RBC](https://www.rbc.com)** | **[2027 Capital Markets, COO Group, Data Analyst (8 months)](https://jobright.ai/jobs/info/6b22f758665b591caac3eb98?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 17 |
 | **[Westinghouse Electric Company](http://www.westinghousenuclear.com)** | **[Summer Intern - Supply Chain & Procurement Job Details / Westinghouse Electric Company, LLC](https://jobright.ai/jobs/info/6aa20028dbc0e60e37e14b1e?utm_campaign=1050&utm_source=git)** | Rock Hill, SC, United States | Hybrid | Dec 17 |
 | **[Gray](http://ow.ly/Ed7S50BKOV3)** | **[Intern, Construction Project Management- Advance Technology Market](https://jobright.ai/jobs/info/6a95ac574c22023a07934fdb?utm_campaign=1050&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 17 |
-| **[Trane Technologies](https://www.tranetechnologies.com)** | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6abab5a77220f52e62ae7cc4?utm_campaign=1050&utm_source=git)** | Livonia, MI, United States | On Site | Dec 17 |
-| ↳ | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6acd3130ddd23cce28a1125b?utm_campaign=1050&utm_source=git)** | Miramar, FL, United States | On Site | Dec 17 |
+| **[Trane Technologies](https://www.tranetechnologies.com)** | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6acd3130ddd23cce28a1125b?utm_campaign=1050&utm_source=git)** | Miramar, FL, United States | On Site | Dec 17 |
+| ↳ | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6abab5a77220f52e62ae7cc4?utm_campaign=1050&utm_source=git)** | Livonia, MI, United States | On Site | Dec 17 |
 | ↳ | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6acd30e5ddd23cce28a1123f?utm_campaign=1050&utm_source=git)** | Denver, CO, United States | On Site | Dec 17 |
 | **[Denali Therapeutics](https://www.denalitherapeutics.com)** | **[Intern, Portfolio & Program Management​](https://jobright.ai/jobs/info/6b1bde97959ce4f699bf8f92?utm_campaign=1050&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 17 |
 | **[Trane Technologies](https://www.tranetechnologies.com)** | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6abab5cb1acb8fc6f09c119c?utm_campaign=1050&utm_source=git)** | Maitland, FL, United States | On Site | Dec 17 |
@@ -86,7 +94,7 @@ For a complete list, click the following sortable link below:
 | **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 16 |
 | ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 16 |
 | **[Lucid Motors](http://lucidmotors.com)** | **[Intern, IT Strategy Analyst, Summer 2027](https://jobright.ai/jobs/info/6b234fdf93b485be54345f15?utm_campaign=1050&utm_source=git)** | Newark, CA, United States | On Site | Dec 16 |
-| **[Honeywell Technologies](http://www.honeywell.com)** | **[Intern - Strategic Sourcing Specialist (Bachelors)](https://jobright.ai/jobs/info/6b232282665b591caac4053b?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 16 |
+| **[Honeywell Technologies](http://www.honeywell.com)** | **[Intern - Strategic Sourcing Specialist (Bachelors)](https://jobright.ai/jobs/info/6b232059714c4b0694cf2421?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 16 |
 | **[Franklin Electric](http://www.franklin-electric.com/corporate/default.aspx)** | **[Summer 2027 Project Management Intern](https://jobright.ai/jobs/info/6ab3e9f8d2f5fbd604be048e?utm_campaign=1050&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 16 |
 | **[Elford, Inc](http://elford.com)** | **[Estimating Intern](https://jobright.ai/jobs/info/6b234817a6f00505d4e67379?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 16 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Supply Chain Intern II, Summer 2027](https://jobright.ai/jobs/info/6afe296e8cffea7c97c90dc9?utm_campaign=1050&utm_source=git)** | Nashua, NH, United States | On Site | Dec 16 |
@@ -96,9 +104,9 @@ For a complete list, click the following sortable link below:
 | **[Murphy Oil Corporation](http://www.murphyoilcorp.com)** | **[2027 Summer Supply Chain Internship](https://jobright.ai/jobs/info/6b22f7a5d650a1260a429630?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 16 |
 | **[Children's National Hospital](https://www.childrensnational.org/)** | **[Administrative Intern- 10 hours weekly](https://jobright.ai/jobs/info/6b232e2a665b591caac409d5?utm_campaign=1050&utm_source=git)** | Washington, DC, United States | On Site | Dec 16 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Capital Project Management](https://jobright.ai/jobs/info/6b22ef58d650a1260a42906c?utm_campaign=1050&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
-| ↳ | **[Summer Intern, NJ Airports Project Management](https://jobright.ai/jobs/info/6b22ef63a6f00505d4e64588?utm_campaign=1050&utm_source=git)** | Newark, NJ, United States | Hybrid | Dec 16 |
-| ↳ | **[Summer Intern, Inventory Control](https://jobright.ai/jobs/info/6b22ef4e714c4b0694cf05cf?utm_campaign=1050&utm_source=git)** | Jersey City, NJ, United States | Hybrid | Dec 16 |
 | ↳ | **[Summer Intern, Program Management](https://jobright.ai/jobs/info/6b230b67d650a1260a42a0c4?utm_campaign=1050&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
+| ↳ | **[Summer Intern, Inventory Control](https://jobright.ai/jobs/info/6b22ef4e714c4b0694cf05cf?utm_campaign=1050&utm_source=git)** | Jersey City, NJ, United States | Hybrid | Dec 16 |
+| ↳ | **[Summer Intern, NJ Airports Project Management](https://jobright.ai/jobs/info/6b22ef63a6f00505d4e64588?utm_campaign=1050&utm_source=git)** | Newark, NJ, United States | Hybrid | Dec 16 |
 | ↳ | **[Summer Intern, Strategic Analysis & Forecasting](https://jobright.ai/jobs/info/6b22ef4d1088b4cc18e458da?utm_campaign=1050&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[Empire State Realty Trust](https://www.esrtreit.com/)** | **[Design & Construction Intern](https://jobright.ai/jobs/info/6b22e569a6f00505d4e6411f?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 16 |
 | **[Cleveland Clinic](http://my.clevelandclinic.org)** | **[Summer 2027 Graduate Administrative Internship](https://jobright.ai/jobs/info/6b232a41714c4b0694cf2811?utm_campaign=1050&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 16 |
@@ -134,27 +142,19 @@ For a complete list, click the following sortable link below:
 | **[BAE Systems](http://www.baesystems.com)** | **[Supply Chain Intern II, Summer 2027](https://jobright.ai/jobs/info/6afe25ab758942b6422b7bfd?utm_campaign=1050&utm_source=git)** | Nashua, NH, United States | On Site | Dec 16 |
 | **[Barnes](https://www.onebarnes.com)** | **[Business Operations - Co-Op](https://jobright.ai/jobs/info/6b23037b665b591caac3f304?utm_campaign=1050&utm_source=git)** | Ogden, UT, United States | On Site | Dec 16 |
 | **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[Intern, Engineering Project Management - Summer 2027 - 4 Months](https://jobright.ai/jobs/info/6b22e63593b485be54342b0f?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 16 |
-| **[Republic Finance](http://republicfinance.com/)** | **[Branch Operations Intern](https://jobright.ai/jobs/info/6afe1480758942b6422b7268?utm_campaign=1050&utm_source=git)** | Greenville, NC, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae80aef77c09cb3bd4b9adc?utm_campaign=1050&utm_source=git)** | Olive Branch, MS, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a790dcf7f64923b623e?utm_campaign=1050&utm_source=git)** | Matthews, NC, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af786538242286400646337?utm_campaign=1050&utm_source=git)** | Pearl, MS, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae10fe21f9d9308370a74cf?utm_campaign=1050&utm_source=git)** | West Allis, WI, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af7864fd0eefb7d11b8d691?utm_campaign=1050&utm_source=git)** | Attalla, AL, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af4c7503a9a26aee70a06f2?utm_campaign=1050&utm_source=git)** | Hoover, AL, United States | On Site | Dec 16 |
+| **[Republic Finance](http://republicfinance.com/)** | **[Branch Operations Intern](https://jobright.ai/jobs/info/6afce19e94232f5ac42d2f40?utm_campaign=1050&utm_source=git)** | Cookeville, TN, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af4ff639144106c56a235a0?utm_campaign=1050&utm_source=git)** | Fayetteville, NC, United States | On Site | Dec 16 |
 | ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b05f674dbad4c4bd250305a?utm_campaign=1050&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af786538242286400646337?utm_campaign=1050&utm_source=git)** | Pearl, MS, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern - (Bilingual Preferred)](https://jobright.ai/jobs/info/6b1c558e2e69ff207dfbb1ae?utm_campaign=1050&utm_source=git)** | Lufkin, TX, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0dbbe3c5b0bc482623e059?utm_campaign=1050&utm_source=git)** | Weatherford, TX, United States | On Site | Dec 16 |
 | ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae8b745fb2cd420ace67dd2?utm_campaign=1050&utm_source=git)** | Grenada, MS, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b119a7e3a8d78505c9bc3a3?utm_campaign=1050&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae8da81061d6d7ff3d7dcb3?utm_campaign=1050&utm_source=git)** | Tupelo, MS, United States | On Site | Dec 16 |
 | ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae4c636d7424a2a828e862c?utm_campaign=1050&utm_source=git)** | Groveport, OH, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ac00c5bd9621c5b28396011?utm_campaign=1050&utm_source=git)** | Charleston, SC, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6afb253c5305ed998d91a323?utm_campaign=1050&utm_source=git)** | Columbia, MS, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b105f3f6aaa284d4e2018ac?utm_campaign=1050&utm_source=git)** | Columbus, GA, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b072644fbcb892eea5e0bf9?utm_campaign=1050&utm_source=git)** | Austin, TX, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae145bbde23f466ec8bdb35?utm_campaign=1050&utm_source=git)** | Eau Claire, WI, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6aecfc983a3fa7f03ea8b011?utm_campaign=1050&utm_source=git)** | Dayton, OH, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a980dcf7f64923b6241?utm_campaign=1050&utm_source=git)** | Asheville, NC, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b11ac06a7230599b17daf96?utm_campaign=1050&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ab2b47330340229a322f414?utm_campaign=1050&utm_source=git)** | Arnold, MO, United States | On Site | Dec 16 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6aea32e3897466e69e31c9ce?utm_campaign=1050&utm_source=git)** | Gardendale, Alabama, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6af7864fd0eefb7d11b8d691?utm_campaign=1050&utm_source=git)** | Attalla, AL, United States | On Site | Dec 16 |
 | ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6afc7e2a755d7cdf65800dd2?utm_campaign=1050&utm_source=git)** | Corinth, MS, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6ae80aef77c09cb3bd4b9adc?utm_campaign=1050&utm_source=git)** | Olive Branch, MS, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0f0759b92357529f9201fe?utm_campaign=1050&utm_source=git)** | Pikeville, KY, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6afcb8b394232f5ac42d1010?utm_campaign=1050&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern (Bilingual Preferred)](https://jobright.ai/jobs/info/6b1b03e45eb9f35750a98faa?utm_campaign=1050&utm_source=git)** | Odessa, TX, United States | On Site | Dec 16 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0a0a79dd884ad2cc58f2e6?utm_campaign=1050&utm_source=git)** | Bluffton, SC, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
