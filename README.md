@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Office Depot](http://officedepot.com)** | **[2027 Summer Intern: Operations & Supply Chain - Join our Early Talent Community](https://jobright.ai/jobs/info/6ab417167bd0813713315ae9?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 17 |
 | **[Tesla](https://www.tesla.com)** | **[Internship, Program Manager, Service (Summer 2027)](https://jobright.ai/jobs/info/6b2486bcd32cd76f641e9511?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
 | **[Steelcase](https://www.steelcase.com/)** | **[2027 Facilities Summer Intern](https://jobright.ai/jobs/info/6b246485155d4348d2e2e974?utm_campaign=1050&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 17 |
 | **[Global Partners LP](http://www.globalp.com/)** | **[Terminal Intern](https://jobright.ai/jobs/info/6b2476ae79cb96bfd8bf34dc?utm_campaign=1050&utm_source=git)** | Newton, United States | On Site | Dec 17 |
@@ -115,8 +116,8 @@ For a complete list, click the following sortable link below:
 | **[Obra Capital](https://www.obra.com/)** | **[2027 Summer Analyst, Operations](https://jobright.ai/jobs/info/6b24247ed32cd76f641e643e?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
 | **[Antunes](http://www.ajantunes.com)** | **[Project Management Intern](https://jobright.ai/jobs/info/6b24125de1324869ae9fccac?utm_campaign=1050&utm_source=git)** | Carol Stream, IL, United States | On Site | Dec 17 |
 | **[CN](http://www.cn.ca)** | **[Intern Strategy - Indigenous](https://jobright.ai/jobs/info/6b24220f4f423626a864c937?utm_campaign=1050&utm_source=git)** | Quebec, Canada | Hybrid | Dec 17 |
-| **[Prologis](http://www.prologis.com)** | **[Real Estate Operations Intern](https://jobright.ai/jobs/info/6ae3ca66c3139b475b5b03b9?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 17 |
-| ↳ | **[Real Estate Operations Intern](https://jobright.ai/jobs/info/6ace878da0453f9ba6249673?utm_campaign=1050&utm_source=git)** | Columbia, MD, United States | On Site | Dec 17 |
+| **[Prologis](http://www.prologis.com)** | **[Real Estate Operations Intern](https://jobright.ai/jobs/info/6ace878da0453f9ba6249673?utm_campaign=1050&utm_source=git)** | Columbia, MD, United States | On Site | Dec 17 |
+| ↳ | **[Real Estate Operations Intern](https://jobright.ai/jobs/info/6ae3ca66c3139b475b5b03b9?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 17 |
 | **[Henkel](http://www.henkel.com)** | **[Procurement Intern Spring-Summer 2027 (7 month duration)](https://jobright.ai/jobs/info/6aa4d58da77a53f5a156e48a?utm_campaign=1050&utm_source=git)** | Rocky Hill, CT, United States | On Site | Dec 17 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b11974f1ea92104b5f82740?utm_campaign=1050&utm_source=git)** | New Brighton, MN, United States | Hybrid | Dec 17 |
 | **[Samet Corporation](https://www.sametcorp.com/)** | **[Summer 2027 Internship Program - Greenville](https://jobright.ai/jobs/info/6b23e57be1324869ae9fb601?utm_campaign=1050&utm_source=git)** | North Charleston, SC, United States | On Site | Dec 17 |
@@ -135,26 +136,25 @@ For a complete list, click the following sortable link below:
 | **[The Mix Global](https://themixglobal.com/)** | **[Assistant Project Manager (Co-Op program)](https://jobright.ai/jobs/info/6b23f5dd79cb96bfd8bef0d2?utm_campaign=1050&utm_source=git)** | New York, NY, United States | Hybrid | Dec 17 |
 | **[EMCOR Group, Inc.](http://emcorgroup.com)** | **[Mechanical, Project Intern](https://jobright.ai/jobs/info/6aa5e37b82e82a31997bee7c?utm_campaign=1050&utm_source=git)** | Richmond, VA, United States | On Site | Dec 17 |
 | **[Bombardier](https://www.bombardier.com/en/aerospace.html)** | **[Strategy & Data Analyst Intern- Wichita, KS](https://jobright.ai/jobs/info/6b074cbb08b131a5c6579803?utm_campaign=1050&utm_source=git)** | Wichita, KS, United States, 67209 | On Site | Dec 17 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Land Intern - Fort Worth North](https://jobright.ai/jobs/info/6ac2ec5a8ff3fb9b3bc80754?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac941dec3a8af9c54a09e88?utm_campaign=1050&utm_source=git)** | Panama City, Florida, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6c11ed85922de20ce6ac4?utm_campaign=1050&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ae4049dd7424a2a828e4c4f?utm_campaign=1050&utm_source=git)** | Orlando, Florida, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern - Fort Worth South](https://jobright.ai/jobs/info/6ab6de6262bb1fbd451dc455?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6c9ac39fd8792cb73c107?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab4b29c6ee03b57e1d43c45?utm_campaign=1050&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 17 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac75835316e89f61e8af62a?utm_campaign=1050&utm_source=git)** | Akron, OH, United States | On Site | Dec 17 |
 | ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6b13028427e95e21ac716056?utm_campaign=1050&utm_source=git)** | Durham, North Carolina, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ad0115d12303667b98a1dbe?utm_campaign=1050&utm_source=git)** | Davenport, FL, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac75835316e89f61e8af62a?utm_campaign=1050&utm_source=git)** | Akron, OH, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6c9ac39fd8792cb73c107?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 17 |
 | ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6afc705429e5a8844e6585a3?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab4b29c6ee03b57e1d43c45?utm_campaign=1050&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ae4049dd7424a2a828e4c4f?utm_campaign=1050&utm_source=git)** | Orlando, Florida, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac9521ffcdafb60c6a4be79?utm_campaign=1050&utm_source=git)** | Panama City, Florida, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern - Fort Worth South](https://jobright.ai/jobs/info/6ac2ec5d372c01f6cd7305ed?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6addcd85922de20ce6266?utm_campaign=1050&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ae29705eb7e8f715a60f1d6?utm_campaign=1050&utm_source=git)** | Davenport, FL, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Land Intern - Fort Worth North](https://jobright.ai/jobs/info/6ac2ec5a8ff3fb9b3bc80754?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 17 |
 | **[Hudbay Minerals U.S. Business Unit](http://www.hudbayminerals.com/English/Our-Business/Arizona/default.aspx)** | **[Summer 2027 - Project Controls Intern](https://jobright.ai/jobs/info/6b076a396c5083822fdc97a8?utm_campaign=1050&utm_source=git)** | Casa Grande, AZ, United States | On Site | Dec 17 |
 | **[ARCO Design/Build](http://arcodb.com)** | **[Construction Project Manager Intern or Co-Op (2027)](https://jobright.ai/jobs/info/6a8d61d6a5639a4810325c38?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 17 |
 | **[WEG Electric Corp. (USA)](http://www.weg.net)** | **[Project Management Intern](https://jobright.ai/jobs/info/6b24494e79cb96bfd8bf1ea7?utm_campaign=1050&utm_source=git)** | Duluth, GA, United States | On Site | Dec 17 |
 | **[East Point Energy](https://eastpointenergy.com/)** | **[Project Development - Summer Associate](https://jobright.ai/jobs/info/6b2055a6cc9b43b09beb4fc9?utm_campaign=1050&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 17 |
 | **[WEG Electric Corp. (USA)](http://www.weg.net)** | **[Logistics & Supply Chain Intern](https://jobright.ai/jobs/info/6b24494c426e3652083257b6?utm_campaign=1050&utm_source=git)** | Duluth, GA, United States | On Site | Dec 17 |
 | **[J.B. Hunt Transport Services, Inc.](http://www.jbhunt.com)** | **[Operations Internship, Summer 2027](https://jobright.ai/jobs/info/6acd6588a56e5406e57c1306?utm_campaign=1050&utm_source=git)** | St. Petersburg, FL, United States | On Site | Dec 17 |
-| **[Consigli Construction Co., Inc.](http://www.consigli.com)** | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6abd23914ac55253f5d5b55d?utm_campaign=1050&utm_source=git)** | Utica, NY, United States | On Site | Dec 17 |
-| ↳ | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac5298d4ac55253f5d74e80?utm_campaign=1050&utm_source=git)** | Waterville, Maine, United States | On Site | Dec 17 |
-| ↳ | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6a8f18aaa10ee661e24d682d?utm_campaign=1050&utm_source=git)** | Milford, MA, United States | On Site | Dec 17 |
-| ↳ | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6a8f18bfd7c91d0cf446d954?utm_campaign=1050&utm_source=git)** | Portland, ME, United States | On Site | Dec 17 |
+| **[Consigli Construction Co., Inc.](http://www.consigli.com)** | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6b23f8c0155d4348d2e2ae36?utm_campaign=1050&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
 | ↳ | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6a8f18c33ac3a34f92d7f938?utm_campaign=1050&utm_source=git)** | Orono, ME, United States | On Site | Dec 17 |
+| ↳ | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac5298d4ac55253f5d74e80?utm_campaign=1050&utm_source=git)** | Waterville, Maine, United States | On Site | Dec 17 |
+| ↳ | **[Project Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6a8f18aef841e649a7190a49?utm_campaign=1050&utm_source=git)** | Manchester, NH, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
