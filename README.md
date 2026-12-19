@@ -57,7 +57,18 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Focus Loom](https://www.linkedin.com/company/106102351)** | **[Supply Chain & Operations Intern](https://jobright.ai/jobs/info/6b26ae19095adb918528a255?utm_campaign=1050&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 19 |
+| **[CN](http://www.cn.ca)** | **[Intern-Stage Procurement - Performance - Approvisionnement - Performance](https://jobright.ai/jobs/info/6b26abd9095adb918528a225?utm_campaign=1050&utm_source=git)** | Quebec, Canada | Hybrid | Dec 19 |
+| **[Canyon Entertainment Group](https://canyonentertainmentgroup.com)** | **[Operations Management Internship](https://jobright.ai/jobs/info/6b26abd06b78cb638370a38a?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Remote | Dec 19 |
+| **[Johns Manville](http://www.jm.com/)** | **[Business Analytics & Strategy Intern](https://jobright.ai/jobs/info/6b1741d7b9f85466568f5028?utm_campaign=1050&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 19 |
+| **[Zekelman Industries](http://www.zekelman.com)** | **[Intern, Logistics](https://jobright.ai/jobs/info/6ab484887bd0813713317ca4?utm_campaign=1050&utm_source=git)** | Austin, TX, United States | On Site | Dec 19 |
+| **[BetaNXT](https://betanxt.com)** | **[Intern, Operations as a Service (OPaaS)](https://jobright.ai/jobs/info/6b13d449de6c72603b5135af?utm_campaign=1050&utm_source=git)** | New York, NY, United States | Hybrid | Dec 19 |
+| **[Burns & McDonnell](http://www.burnsmcd.com)** | **[Project Management Intern - Construction (Downtown Chicago)](https://jobright.ai/jobs/info/6a990422dd171c72857938f5?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 19 |
+| **[Siemens](https://www.siemens.com)** | **[SkillBridge Internship – Associate Project Manager](https://jobright.ai/jobs/info/6b00d21f2ad6cde5ef24f5f9?utm_campaign=1050&utm_source=git)** | Shoreview, MN, United States | On Site | Dec 19 |
+| ↳ | **[SkillBridge Internship – Associate Project Manager](https://jobright.ai/jobs/info/6ab6ac9e4873fd3fd852e919?utm_campaign=1050&utm_source=git)** | Fairbanks, AK, United States | On Site | Dec 19 |
+| ↳ | **[SkillBridge Internship – Associate Project Manager](https://jobright.ai/jobs/info/6a9b9a2a68f82b40367351eb?utm_campaign=1050&utm_source=git)** | Tyndall AFB, FL, United States | On Site | Dec 19 |
 | **[Alt-Bionics, Inc.](https://altbionics.com/)** | **[Intern Medtech/Robotics Startup](https://jobright.ai/jobs/info/6b269c158c05d77f41269ff5?utm_campaign=1050&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 19 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Construction Intern St. George](https://jobright.ai/jobs/info/6b11ceada7230599b17dc9cf?utm_campaign=1050&utm_source=git)** | Washington, UT, United States | On Site | Dec 19 |
 | **[Adobe](http://www.adobe.com)** | **[2027 Intern - Digital Strategy Analyst, Strategic Advisory](https://jobright.ai/jobs/info/6aa413c4f3aa936e2cdaf9f6?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[2027 Intern - Digital Strategy Analyst, Strategic Advisory](https://jobright.ai/jobs/info/6aa3dfeff7baf881567cbcbb?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | **[Oceaneering](http://www.oceaneering.com/)** | **[SCM Intern, Global Planning](https://jobright.ai/jobs/info/6ad0e7d8a4f99fef819401c5?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 19 |
@@ -92,16 +103,16 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Intern Project Management](https://jobright.ai/jobs/info/6ab4759ed2f5fbd604be38bf?utm_campaign=1050&utm_source=git)** | Warrendale, PA, United States | Hybrid | Dec 19 |
 | **[JE Dunn Construction](http://www.jedunn.com)** | **[Campus Intern - All Midwest Locations (Except MN)](https://jobright.ai/jobs/info/6af8200086a9b19681af79eb?utm_campaign=1050&utm_source=git)** | Council Bluffs, IA, United States | On Site | Dec 19 |
 | **[Leidos](https://www.leidos.com)** | **[Migration Project Management Intern](https://jobright.ai/jobs/info/6b259f5614df4cb6e63c6009?utm_campaign=1050&utm_source=git)** | United States | Remote | Dec 19 |
-| **[Aldenaire](https://www.linkedin.com/company/101392937)** | **[Supply Chain & Operations Intern](https://jobright.ai/jobs/info/6b26555b6b78cb6383709a8d?utm_campaign=1050&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 19 |
+| **[LCS](https://www.lcsnet.com/)** | **[Project Management Intern](https://jobright.ai/jobs/info/6ab347ad1e4847ddae918e08?utm_campaign=1050&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 19 |
 | **[Trane Technologies](https://www.tranetechnologies.com)** | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6a959050c8763a3a87ffa9b8?utm_campaign=1050&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 19 |
 | **[Hard Rock International](https://www.hardrockhotels.com)** | **[Intern - F&B Administration](https://jobright.ai/jobs/info/6a8db7baa5639a4810327081?utm_campaign=1050&utm_source=git)** | Hollywood, Florida, United States | On Site | Dec 19 |
 | **[Susquehanna International Group](https://www.sig.com)** | **[Facilities Management Co-op with Drexel University](https://jobright.ai/jobs/info/6b0014713a9a0230ab0258c2?utm_campaign=1050&utm_source=git)** | Bala Cynwyd, Pennsylvania, United States | On Site | Dec 19 |
 | **[HII](https://hii.com)** | **[PROCESS IMPROVEMENT ANALYST SKILLBRDIGE INTERN](https://jobright.ai/jobs/info/6b0d735b621caf01dbd9bd49?utm_campaign=1050&utm_source=git)** | Newport News, VA, United States | On Site | Dec 19 |
 | **[LCS](https://www.lcsnet.com/)** | **[Senior Living Management Intern](https://jobright.ai/jobs/info/6ad79a4a52aa6152bb69d3c5?utm_campaign=1050&utm_source=git)** | Ames, IA, United States | On Site | Dec 19 |
-| ↳ | **[Senior Living Management Intern](https://jobright.ai/jobs/info/6ad79a41950ef68d51841b68?utm_campaign=1050&utm_source=git)** | Savannah, GA, United States | On Site | Dec 19 |
-| ↳ | **[Senior Living Management Intern](https://jobright.ai/jobs/info/6af387c780020ca3a8976b14?utm_campaign=1050&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 19 |
 | ↳ | **[Senior Living Management Intern](https://jobright.ai/jobs/info/6ae3515ad7424a2a828deb4c?utm_campaign=1050&utm_source=git)** | Port Charlotte, FL, United States | On Site | Dec 19 |
 | ↳ | **[Senior Living Management Intern](https://jobright.ai/jobs/info/6ad79a4552aa6152bb69d3bd?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 19 |
+| ↳ | **[Senior Living Management Intern](https://jobright.ai/jobs/info/6ad79a41950ef68d51841b68?utm_campaign=1050&utm_source=git)** | Savannah, GA, United States | On Site | Dec 19 |
+| ↳ | **[Senior Living Management Intern](https://jobright.ai/jobs/info/6af387c780020ca3a8976b14?utm_campaign=1050&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 19 |
 | **[WME](https://www.wmeagency.com)** | **[Intern, IMG Models](https://jobright.ai/jobs/info/6b260f8414df4cb6e63c8686?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[Solenis](http://solenis.com/)** | **[Intern](https://jobright.ai/jobs/info/6b21d535232bf49fe2e75fcf?utm_campaign=1050&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Cloudflare](http://www.cloudflare.com)** | **[Intern Program Manager (12 month contract)](https://jobright.ai/jobs/info/6b25d8988adab3bec560c924?utm_campaign=1050&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 18 |
@@ -110,12 +121,12 @@ For a complete list, click the following sortable link below:
 | **[Hudson Pacific Properties](http://hudsonpacificproperties.com)** | **[2027 NextGen Summer Internship - Property Management](https://jobright.ai/jobs/info/6b258dce8adab3bec560a3d8?utm_campaign=1050&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 18 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Intern – M&A / Growth Analytics](https://jobright.ai/jobs/info/6b25d192095adb918528819d?utm_campaign=1050&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | ↳ | **[Intern - Sourcing](https://jobright.ai/jobs/info/6b25d1898adab3bec560c576?utm_campaign=1050&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
-| **[Associated Wholesale Grocers](http://www.awginc.com)** | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6b25addf14df4cb6e63c658f?utm_campaign=1050&utm_source=git)** | Springfield, MO, United States | On Site | Dec 18 |
-| ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6b25adf36b78cb63837071a0?utm_campaign=1050&utm_source=git)** | Pearl River, LA, United States | On Site | Dec 18 |
-| ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6ad5597725289a0b3bf5ed4b?utm_campaign=1050&utm_source=git)** | St. Cloud, MN, United States | On Site | Dec 18 |
+| **[Associated Wholesale Grocers](http://www.awginc.com)** | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6ad54122810010ec72f5ff27?utm_campaign=1050&utm_source=git)** | Hernando, MS, United States | On Site | Dec 18 |
 | ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6ad5412bebd52f378af8f7b6?utm_campaign=1050&utm_source=git)** | Norfolk, NE, United States | On Site | Dec 18 |
-| ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6ad54122810010ec72f5ff27?utm_campaign=1050&utm_source=git)** | Hernando, MS, United States | On Site | Dec 18 |
+| ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6ad5597725289a0b3bf5ed4b?utm_campaign=1050&utm_source=git)** | St. Cloud, MN, United States | On Site | Dec 18 |
 | ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6b25ade114df4cb6e63c6590?utm_campaign=1050&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 18 |
+| ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6b25addf14df4cb6e63c658f?utm_campaign=1050&utm_source=git)** | Springfield, MO, United States | On Site | Dec 18 |
+| ↳ | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6b25adf36b78cb63837071a0?utm_campaign=1050&utm_source=git)** | Pearl River, LA, United States | On Site | Dec 18 |
 | **[Hudson Pacific Properties](http://hudsonpacificproperties.com)** | **[2027 NextGen Summer Internship - Property Management and Operations](https://jobright.ai/jobs/info/6b258dc614df4cb6e63c55e0?utm_campaign=1050&utm_source=git)** | Seattle, Washington, United States | On Site | Dec 18 |
 | **[International Justice Mission](http://www.ijm.org)** | **[Monitoring, Evaluation, Research & Learning Intern - Summer 2027](https://jobright.ai/jobs/info/6b25bc788adab3bec560be5d?utm_campaign=1050&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 18 |
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Distribution & Transportation Intern – May 2027](https://jobright.ai/jobs/info/6b25cd6c8adab3bec560c43c?utm_campaign=1050&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 18 |
@@ -125,10 +136,10 @@ For a complete list, click the following sortable link below:
 | **[Indiana Farm Bureau Insurance](http://www.infarmbureau.com)** | **[Life Operations Intern - Summer 2027](https://jobright.ai/jobs/info/6b259e21b389ac6326ac25e8?utm_campaign=1050&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 18 |
 | **[Music@Menlo](https://musicatmenlo.org)** | **[Operations Intern](https://jobright.ai/jobs/info/6b25ca458adab3bec560c36c?utm_campaign=1050&utm_source=git)** | Atherton, California, United States | On Site | Dec 18 |
 | **[Sysco](http://sysco.com)** | **[Warehouse Operations Intern](https://jobright.ai/jobs/info/6b2493fde1324869aea00b21?utm_campaign=1050&utm_source=git)** | Arizona, United States | On Site | Dec 18 |
-| ↳ | **[Warehouse Operations Intern](https://jobright.ai/jobs/info/6b245a6e426e365208326102?utm_campaign=1050&utm_source=git)** | Riverside, California, United States | On Site | Dec 18 |
-| ↳ | **[Warehouse Operations Intern](https://jobright.ai/jobs/info/6b245a774f423626a864e86e?utm_campaign=1050&utm_source=git)** | Florida, United States | On Site | Dec 18 |
 | ↳ | **[Warehouse Operations Intern](https://jobright.ai/jobs/info/6b245a7ae1324869ae9ff3cf?utm_campaign=1050&utm_source=git)** | United States | On Site | Dec 18 |
+| ↳ | **[Warehouse Operations Intern](https://jobright.ai/jobs/info/6b245a6e426e365208326102?utm_campaign=1050&utm_source=git)** | Riverside, California, United States | On Site | Dec 18 |
 | ↳ | **[Warehouse Operations Intern](https://jobright.ai/jobs/info/6b245a89d32cd76f641e8158?utm_campaign=1050&utm_source=git)** | Ventura, California, United States | On Site | Dec 18 |
+| ↳ | **[Warehouse Operations Intern](https://jobright.ai/jobs/info/6b245a774f423626a864e86e?utm_campaign=1050&utm_source=git)** | Florida, United States | On Site | Dec 18 |
 | **[Menlo School](https://www.menloschool.org/)** | **[Operations Intern](https://jobright.ai/jobs/info/6b25c8a3095adb9185287f1b?utm_campaign=1050&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
 | **[Sunoco LP](https://www.sunocolp.com)** | **[Intern - Sourcing](https://jobright.ai/jobs/info/6b25c6e98adab3bec560c23b?utm_campaign=1050&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | ↳ | **[Intern - Scheduling](https://jobright.ai/jobs/info/6b25c6e614df4cb6e63c7447?utm_campaign=1050&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 18 |
@@ -145,16 +156,5 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Retail Operations Intern](https://jobright.ai/jobs/info/6b258b1fb389ac6326ac1be8?utm_campaign=1050&utm_source=git)** | Batavia, OH, United States | On Site | Dec 18 |
 | **[Clean Harbors](http://www.cleanharbors.com)** | **[Lodging Operations Project Manager Industrial Services Intern / Summer 2027](https://jobright.ai/jobs/info/6b25ba69095adb9185287966?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 18 |
 | **[HPC Industrial powered by Clean Harbors](https://www.hpc-industrial.com)** | **[Lodging Operations Project Manager Industrial Services Intern / Summer 2027](https://jobright.ai/jobs/info/6b25ba606b78cb6383707af3?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 18 |
-| **[AMH](https://www.amh.com)** | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4ba602278454e18c37f9d?utm_campaign=1050&utm_source=git)** | Irving, TX, United States | On Site | Dec 18 |
-| ↳ | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4b2092278454e18c37a05?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
-| ↳ | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4ba393a9a26aee70a0163?utm_campaign=1050&utm_source=git)** | Nashville, TN, United States | On Site | Dec 18 |
-| ↳ | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4ba3a2278454e18c37f7c?utm_campaign=1050&utm_source=git)** | Orlando, FL, United States | On Site | Dec 18 |
-| ↳ | **[Resident Management Intern](https://jobright.ai/jobs/info/6b25abe68c05d77f41266e5c?utm_campaign=1050&utm_source=git)** | Mason, OH, United States | On Site | Dec 18 |
-| ↳ | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4ba3e3a9a26aee70a016d?utm_campaign=1050&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 18 |
-| ↳ | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4b20a1b2c5dcbbcd6362d?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 18 |
-| ↳ | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4ba3c3a9a26aee70a016a?utm_campaign=1050&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 18 |
-| **[McCain Foods](http://www.mccain.com)** | **[Production Management Internship](https://jobright.ai/jobs/info/6b258811095adb9185285cdb?utm_campaign=1050&utm_source=git)** | Carberry, Manitoba, Canada | On Site | Dec 18 |
-| ↳ | **[Production Management Internship](https://jobright.ai/jobs/info/6b25881e6b78cb6383705fc2?utm_campaign=1050&utm_source=git)** | Grand Island, NE, United States | On Site | Dec 18 |
-| **[IBM](http://www.ibm.com)** | **[Entry Level Supply Chain Operations 2027](https://jobright.ai/jobs/info/6aea10111ba298c77776ef7d?utm_campaign=1050&utm_source=git)** | Poughkeepsie, NY, United States | Hybrid | Dec 18 |
-| **[Clean Harbors](http://www.cleanharbors.com)** | **[Lodging Operations Project Manager Industrial Services Intern / Summer 2027](https://jobright.ai/jobs/info/6b25b30c14df4cb6e63c6815?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 18 |
+| **[AMH](https://www.amh.com)** | **[Resident Management Intern](https://jobright.ai/jobs/info/6af4ba393a9a26aee70a0163?utm_campaign=1050&utm_source=git)** | Nashville, TN, United States | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
