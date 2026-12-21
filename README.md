@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 20 |
+| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 20 |
 | **[Kimray, Inc](https://www.kimray.com)** | **[Supply Chain (Data Analytics) Intern](https://jobright.ai/jobs/info/6b285d7514df4cb6e63cd20b?utm_campaign=1050&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 20 |
 | **[Ace Hardware Corporation](http://www.acehardware.com/)** | **[Supply Chain Process Intern (Summer 2027)](https://jobright.ai/jobs/info/6b00760189d8ca1e84956410?utm_campaign=1050&utm_source=git)** | Visalia, CA, United States | On Site | Dec 20 |
 | **[Kohler Hospitality](https://www.kohlerwisconsin.com)** | **[Intern FOH - Food & Beverage, The American Club](https://jobright.ai/jobs/info/6aa8c4b483a6750b1adfa244?utm_campaign=1050&utm_source=git)** | Kohler, WI, United States | On Site | Dec 20 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[CN](http://www.cn.ca)** | **[Intern-Stage Strategy - Stratégie](https://jobright.ai/jobs/info/6b26b3a5b389ac6326ac5d87?utm_campaign=1050&utm_source=git)** | Quebec, Canada | Hybrid | Dec 19 |
 | **[McDermott International, Ltd](http://www.mcdermott.com)** | **[Intern](https://jobright.ai/jobs/info/6aedc42dbd2f33eea72d3d74?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Asset Strategy and Project Management Intern](https://jobright.ai/jobs/info/6b09ba670dcf7f64923b5063?utm_campaign=1050&utm_source=git)** | Basking Ridge, NJ, United States | On Site | Dec 19 |
-| **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 19 |
-| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 19 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
