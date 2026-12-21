@@ -57,13 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[City Manager's Office Intern](https://jobright.ai/jobs/info/6b28e3ef14df4cb6e63ce2f3?utm_campaign=1050&utm_source=git)** | Mountain View, CA, United States | Remote | Dec 21 |
 | **[BGIS](https://www.bgis.com)** | **[Intern, Project Management](https://jobright.ai/jobs/info/6b28ccbb8adab3bec5612b83?utm_campaign=1050&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 20 |
-| **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 20 |
-| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 20 |
+| **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 20 |
+| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 20 |
 | **[Kimray, Inc](https://www.kimray.com)** | **[Supply Chain (Data Analytics) Intern](https://jobright.ai/jobs/info/6b285d7514df4cb6e63cd20b?utm_campaign=1050&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 20 |
 | **[Ace Hardware Corporation](http://www.acehardware.com/)** | **[Supply Chain Process Intern (Summer 2027)](https://jobright.ai/jobs/info/6b00760189d8ca1e84956410?utm_campaign=1050&utm_source=git)** | Visalia, CA, United States | On Site | Dec 20 |
-| **[Kohler Hospitality](https://www.kohlerwisconsin.com)** | **[Intern - Food & Beverage, Blackwolf Run](https://jobright.ai/jobs/info/6ae1da6b829a3bada15fee9a?utm_campaign=1050&utm_source=git)** | Kohler, WI, United States | On Site | Dec 20 |
-| ↳ | **[Intern FOH - Food & Beverage, The American Club](https://jobright.ai/jobs/info/6aa8c4b483a6750b1adfa244?utm_campaign=1050&utm_source=git)** | Kohler, WI, United States | On Site | Dec 20 |
+| **[Kohler Hospitality](https://www.kohlerwisconsin.com)** | **[Intern FOH - Food & Beverage, The American Club](https://jobright.ai/jobs/info/6aa8c4b483a6750b1adfa244?utm_campaign=1050&utm_source=git)** | Kohler, WI, United States | On Site | Dec 20 |
+| ↳ | **[Intern - Food & Beverage, Blackwolf Run](https://jobright.ai/jobs/info/6ae1da6b829a3bada15fee9a?utm_campaign=1050&utm_source=git)** | Kohler, WI, United States | On Site | Dec 20 |
 | ↳ | **[Intern - Food & Beverage, Whistling Straits](https://jobright.ai/jobs/info/6aa48febc1928370a285e719?utm_campaign=1050&utm_source=git)** | Kohler, WI, United States | On Site | Dec 20 |
 | **[Philips](https://www.philips.com)** | **[MBA Intern – Operations Leadership Development Program – Murrysville, PA; Cambridge, MA; Nashville, TN - Summer 2027](https://jobright.ai/jobs/info/6b2891ad14df4cb6e63cd846?utm_campaign=1050&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 20 |
 | **[BDO Canada](http://www.bdo.ca/en/pages/default.aspx)** | **[Co-op or Intern, Administration (Winter 2027) Brandon](https://jobright.ai/jobs/info/6b13382f64a918e3999f9805?utm_campaign=1050&utm_source=git)** | Brandon, Manitoba, Canada | Hybrid | Dec 20 |
@@ -72,7 +73,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Technical Project Analyst Intern](https://jobright.ai/jobs/info/6b27fe88095adb918528ce19?utm_campaign=1050&utm_source=git)** | Lowell, MA, United States | On Site | Dec 20 |
 | **[Paradies Lagardère](https://www.paradieslagardere.com/)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ad251b55290d4375c45229e?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 20 |
 | **[STERIS](http://steris.com)** | **[Intern, Mobile Solutions](https://jobright.ai/jobs/info/6aee048acaf8e660b87d9909?utm_campaign=1050&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 20 |
-| **[Dassault Falcon Jet](http://www.dassaultfalcon.com)** | **[SUPPLY CHAIN COOP](https://jobright.ai/jobs/info/6ab6b9529d4843569fe4f172?utm_campaign=1050&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 20 |
+| **[Dassault Falcon Jet](http://www.dassaultfalcon.com)** | **[SUPPLY CHAIN COOP](https://jobright.ai/jobs/info/6abdc0254ac55253f5d5ec61?utm_campaign=1050&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 20 |
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Operations Internship (Summer 2027)](https://jobright.ai/jobs/info/6b27feea095adb918528ce29?utm_campaign=1050&utm_source=git)** | Auburn, WA, United States | On Site | Dec 20 |
 | **[Valeo](http://www.valeo.com/en/)** | **[Project Management Intern (Year-Round)](https://jobright.ai/jobs/info/6aee6e1cd20350c7a507d479?utm_campaign=1050&utm_source=git)** | Auburn Hills, MI, United States | On Site | Dec 20 |
 | **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Construction Intern St. George](https://jobright.ai/jobs/info/6b11ceada7230599b17dc9cf?utm_campaign=1050&utm_source=git)** | Washington, UT, United States | On Site | Dec 20 |
@@ -122,8 +123,8 @@ For a complete list, click the following sortable link below:
 | **[Saab, Inc.](https://www.saab.com/markets/united-states)** | **[Program Management Co-Op (Summer 2027)](https://jobright.ai/jobs/info/6ad011fd2cc4e9d17e90c02e?utm_campaign=1050&utm_source=git)** | East Syracuse, NY, United States | On Site | Dec 20 |
 | **[Amgen](http://www.amgen.com)** | **[Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)](https://jobright.ai/jobs/info/6b25a04c6b78cb6383706bc3?utm_campaign=1050&utm_source=git)** | United States | Remote | Dec 20 |
 | ↳ | **[Grad Co-op - Operations - New Albany, OH (Spring Semester 2027)](https://jobright.ai/jobs/info/6b22e24fd650a1260a428a66?utm_campaign=1050&utm_source=git)** | New Albany, OH, United States | On Site | Dec 20 |
-| **[Westwood Professional Services](http://www.westwoodps.com/)** | **[Program Management Intern](https://jobright.ai/jobs/info/6a988666af954907d6573d10?utm_campaign=1050&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 20 |
-| ↳ | **[Program Management Intern](https://jobright.ai/jobs/info/6a98866883fc633357631fb1?utm_campaign=1050&utm_source=git)** | Baton Rouge, LA, United States | On Site | Dec 20 |
+| **[Westwood Professional Services](http://www.westwoodps.com/)** | **[Program Management Intern](https://jobright.ai/jobs/info/6a98866883fc633357631fb1?utm_campaign=1050&utm_source=git)** | Baton Rouge, LA, United States | On Site | Dec 20 |
+| ↳ | **[Program Management Intern](https://jobright.ai/jobs/info/6a988666af954907d6573d10?utm_campaign=1050&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 20 |
 | **[STO Building Group](https://stobuildinggroup.com)** | **[Intern](https://jobright.ai/jobs/info/6aee4f73bd2f33eea72daaf1?utm_campaign=1050&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 20 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6a99901990a313642c650f41?utm_campaign=1050&utm_source=git)** | Stamford, CT, United States | On Site | Dec 20 |
 | **[Wheels, LLC](https://www.wheels.com)** | **[Temporary Operations Internship - Now Accepting Applications for Fall!](https://jobright.ai/jobs/info/6a46180f971cd25b06f8b32e?utm_campaign=1050&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 20 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Koch](https://www.kochinc.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ab6fde3ba1c25652c610fcd?utm_campaign=1050&utm_source=git)** | Green Bay, WI, United States | Hybrid | Dec 19 |
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Global Business Strategy & Analytics Intern](https://jobright.ai/jobs/info/6aed0a1eab48a70793820cab?utm_campaign=1050&utm_source=git)** | Basking Ridge, NJ, United States | On Site | Dec 19 |
 | **[CN](http://www.cn.ca)** | **[Intern-Stage Strategy - Stratégie](https://jobright.ai/jobs/info/6b26b3a5b389ac6326ac5d87?utm_campaign=1050&utm_source=git)** | Quebec, Canada | Hybrid | Dec 19 |
-| **[McDermott International, Ltd](http://www.mcdermott.com)** | **[Intern](https://jobright.ai/jobs/info/6aedc42dbd2f33eea72d3d74?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
