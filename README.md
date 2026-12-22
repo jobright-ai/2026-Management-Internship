@@ -57,10 +57,19 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Rocket](https://www.rocketcompanies.com)** | **[Executive Assistant Intern - Winter 2027](https://jobright.ai/jobs/info/6b2a5466d4dcb5146591009a?utm_campaign=1050&utm_source=git)** | Detroit, MI, United States | On Site | Dec 22 |
+| **[TikTok](https://www.tiktok.com)** | **[Category Project Intern (TikTok Shop - Print On Demand Team) - 2026 Start](https://jobright.ai/jobs/info/6b2a5392fe20d4b58224f868?utm_campaign=1050&utm_source=git)** | Seattle, WA, United States | On Site | Dec 22 |
+| **[Advanced Sterilization Products](http://www.asp.com/)** | **[Materials Planning Intern](https://jobright.ai/jobs/info/6b0e0f644ecd54c2a7ecd4de?utm_campaign=1050&utm_source=git)** | Everett, WA, United States | On Site | Dec 22 |
+| **[TikTok](https://www.tiktok.com)** | **[Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start](https://jobright.ai/jobs/info/6b17c02837079c74d55885eb?utm_campaign=1050&utm_source=git)** | Seattle, WA, United States | On Site | Dec 22 |
+| ↳ | **[Category Management Project Intern (TikTok Shop - CA Operation) - 2026 Start](https://jobright.ai/jobs/info/6b2a51200f76006e96e09caa?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
+| ↳ | **[Category Management Project Intern (TTikTok Shop - US Operation) - 2026 Start](https://jobright.ai/jobs/info/6b17c009f28a70c909493863?utm_campaign=1050&utm_source=git)** | Los Angeles, United States | On Site | Dec 22 |
+| **[Uber Freight](https://www.uberfreight.com)** | **[TM Operations Intern - Summer 2027](https://jobright.ai/jobs/info/6b0dea322899ca384738b942?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 22 |
+| **[New York Power Authority](http://www.nypa.gov)** | **[AGILe Intern](https://jobright.ai/jobs/info/6af8957c86a9b19681afa657?utm_campaign=1050&utm_source=git)** | Albany, NY, United States | On Site | Dec 22 |
 | **[Wellmark Blue Cross and Blue Shield](https://www.wellmark.com/)** | **[Operations Internship - Insure Your Future](https://jobright.ai/jobs/info/6aa8b9a283a6750b1adf9e24?utm_campaign=1050&utm_source=git)** | Des Moines, IA, United States | Hybrid | Dec 22 |
 | **[BioMed Realty](http://www.biomedrealty.com)** | **[Internship - Business Transformation, San Diego (Summer 2027)](https://jobright.ai/jobs/info/6b1724590e5f00f17d06baba?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 22 |
+| **[New York Power Authority](http://www.nypa.gov)** | **[Digital Transformation Office Intern](https://jobright.ai/jobs/info/6b0470a6a72582cade08d8cc?utm_campaign=1050&utm_source=git)** | White Plains, NY, United States | On Site | Dec 22 |
+| **[HII](https://hii.com)** | **[FACILITIES PLANNER SKILLBRIDGE INTERN](https://jobright.ai/jobs/info/6b0de4c7c5b0bc482623fc13?utm_campaign=1050&utm_source=git)** | Newport News, VA, United States | On Site | Dec 22 |
 | **[TikTok](https://www.tiktok.com)** | **[Category Management Project Intern (TikTok Shop - US Operation - General Skincare) - 2027 Start](https://jobright.ai/jobs/info/6b17a3e8752291562189efed?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
-| ↳ | **[Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start](https://jobright.ai/jobs/info/6b2a350e6b78cb638371607d?utm_campaign=1050&utm_source=git)** | Seattle, WA, United States | On Site | Dec 22 |
 | ↳ | **[Category Management Project Intern (TikTok Shop - US Operation - K-Beauty & Lifestyle) - 2027 Start](https://jobright.ai/jobs/info/6b2a34e26b78cb6383716077?utm_campaign=1050&utm_source=git)** | Los Angeles, United States | On Site | Dec 22 |
 | **[U.S. Customs and Border Protection](http://www.cbp.gov)** | **[Student Trainee (Administrative & Office Support)](https://jobright.ai/jobs/info/6b2a1dc414df4cb6e63d564f?utm_campaign=1050&utm_source=git)** | Mobile, AL, United States | On Site | Dec 21 |
 | ↳ | **[Student Trainee (Administrative & Office Support)](https://jobright.ai/jobs/info/6b2a1db3095adb9185295c51?utm_campaign=1050&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 21 |
@@ -109,11 +118,11 @@ For a complete list, click the following sortable link below:
 | **[J.B. Hunt Transport Services, Inc.](http://www.jbhunt.com)** | **[Operations Internship, January 2027](https://jobright.ai/jobs/info/6b19fe988eda238cfd980e5c?utm_campaign=1050&utm_source=git)** | Richmond, VA, United States | On Site | Dec 21 |
 | ↳ | **[Operations Internship, Spring 2027](https://jobright.ai/jobs/info/6b0dcd172899ca384738a4c9?utm_campaign=1050&utm_source=git)** | Westfield, MA, United States | On Site | Dec 21 |
 | ↳ | **[Operations Internship](https://jobright.ai/jobs/info/6af332e280020ca3a897321e?utm_campaign=1050&utm_source=git)** | Dublin, OH, United States | On Site | Dec 21 |
-| ↳ | **[Operations Internship, May 2027](https://jobright.ai/jobs/info/6a9acd5c90a313642c6563bb?utm_campaign=1050&utm_source=git)** | 95th Street, Pleasant Prairie, WI, United States | On Site | Dec 21 |
-| ↳ | **[Operations Internship, Fall 2026](https://jobright.ai/jobs/info/6a8dc489a5639a4810327663?utm_campaign=1050&utm_source=git)** | Westfield, MA, United States | On Site | Dec 21 |
-| ↳ | **[Operations Internship, Summer 2027](https://jobright.ai/jobs/info/6acd6588a56e5406e57c1306?utm_campaign=1050&utm_source=git)** | St. Petersburg, FL, United States | On Site | Dec 21 |
 | ↳ | **[Operations Internship, Spring 2027](https://jobright.ai/jobs/info/6b20386e8c0267a4944633a3?utm_campaign=1050&utm_source=git)** | West Haven, CT, United States | On Site | Dec 21 |
 | ↳ | **[Operations Internship, Spring 2027](https://jobright.ai/jobs/info/6b0dcce539539c788e6dc1ab?utm_campaign=1050&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 21 |
+| ↳ | **[Operations Internship, May 2027](https://jobright.ai/jobs/info/6a9acd5c90a313642c6563bb?utm_campaign=1050&utm_source=git)** | 95th Street, Pleasant Prairie, WI, United States | On Site | Dec 21 |
+| ↳ | **[Operations Internship, Summer 2027](https://jobright.ai/jobs/info/6acd6588a56e5406e57c1306?utm_campaign=1050&utm_source=git)** | St. Petersburg, FL, United States | On Site | Dec 21 |
+| ↳ | **[Operations Internship, Fall 2026](https://jobright.ai/jobs/info/6a8dc489a5639a4810327663?utm_campaign=1050&utm_source=git)** | Westfield, MA, United States | On Site | Dec 21 |
 | **[Mercedes-Benz Research & Development North America, Inc.](http://www.mbrdna.com)** | **[AI Program Manager Intern](https://jobright.ai/jobs/info/6b29aab514df4cb6e63d324c?utm_campaign=1050&utm_source=git)** | San Jose, CA, United States | On Site | Dec 21 |
 | **[Newmark](https://www.nmrk.com)** | **[Intern - Rev](https://jobright.ai/jobs/info/6b297066b389ac6326acd202?utm_campaign=1050&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 21 |
 | **[ADM](http://www.adm.com)** | **[Process Improvement Intern – Erlanger, KY](https://jobright.ai/jobs/info/6ad7eb97950ef68d51845695?utm_campaign=1050&utm_source=git)** | Erlanger, KY, United States | On Site | Dec 21 |
@@ -127,12 +136,12 @@ For a complete list, click the following sortable link below:
 | **[Riddell](http://www.riddell.com/)** | **[Intern - Supply Chain & Logistics](https://jobright.ai/jobs/info/6b29a5f88adab3bec56176e0?utm_campaign=1050&utm_source=git)** | North Ridgeville, OH, United States | On Site | Dec 21 |
 | **[Franke Group](https://www.franke.com/in/en/home.html)** | **[Supply Chain Intern - Franke FoodService](https://jobright.ai/jobs/info/6b29907d6b78cb6383712abe?utm_campaign=1050&utm_source=git)** | Smyrna, TN, United States | On Site | Dec 21 |
 | **[Hilb Group](http://hilbgroup.com)** | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad29538c4290cef1412bbb9?utm_campaign=1050&utm_source=git)** | Hammond, LA, United States | On Site | Dec 21 |
-| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c0?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 21 |
-| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad2953ac4290cef1412bbbd?utm_campaign=1050&utm_source=git)** | Southborough, MA, United States | On Site | Dec 21 |
-| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad28233810010ec72f586f0?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 21 |
 | ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad29536c4290cef1412bbb7?utm_campaign=1050&utm_source=git)** | Orlando, FL, United States | On Site | Dec 21 |
-| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6b15312ab9ba3f5e953007e0?utm_campaign=1050&utm_source=git)** | Louisville, KY, United States | On Site | Dec 21 |
 | ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad295385290d4375c453d34?utm_campaign=1050&utm_source=git)** | Hyannis, MA, United States | On Site | Dec 21 |
+| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6b15312ab9ba3f5e953007e0?utm_campaign=1050&utm_source=git)** | Louisville, KY, United States | On Site | Dec 21 |
+| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6af86d2d34e2d29dcb7553c0?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 21 |
+| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad28233810010ec72f586f0?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 21 |
+| ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad2953ac4290cef1412bbbd?utm_campaign=1050&utm_source=git)** | Southborough, MA, United States | On Site | Dec 21 |
 | ↳ | **[Property & Casualty Intern](https://jobright.ai/jobs/info/6ad2953af04335fc70ed652c?utm_campaign=1050&utm_source=git)** | Roseland, NJ, United States | On Site | Dec 21 |
 | **[Jenner & Block](http://jenner.com/)** | **[Operational Excellence Intern](https://jobright.ai/jobs/info/6b299d8f6b78cb6383713281?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 21 |
 | ↳ | **[Operations Intern](https://jobright.ai/jobs/info/6b299d826b78cb638371327b?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 21 |
@@ -148,13 +157,4 @@ For a complete list, click the following sortable link below:
 | **[DecisionHR](https://www.decisionhr.com)** | **[Operations Analyst Intern](https://jobright.ai/jobs/info/6b29841f8c05d77f412721b9?utm_campaign=1050&utm_source=git)** | St. Petersburg, FL, United States | Hybrid | Dec 21 |
 | **[Alphabet Inc.](https://abc.xyz)** | **[2027 Intern, Business Operations: Finance & Operations](https://jobright.ai/jobs/info/6b2983878adab3bec56165eb?utm_campaign=1050&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 21 |
 | **[ADM](http://www.adm.com)** | **[Operations Leadership Development Program (Rotational)](https://jobright.ai/jobs/info/6a930c74c12c90443efcb1f6?utm_campaign=1050&utm_source=git)** | Decatur, IL, United States | On Site | Dec 21 |
-| **[Spencer's](http://www.spencersonline.com/)** | **[Operations Supervisor Summer Internship](https://jobright.ai/jobs/info/6b22755dd650a1260a424909?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 21 |
-| ↳ | **[Inventory Control Summer Internship](https://jobright.ai/jobs/info/6b1ad63acff1146cbfb47b71?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 21 |
-| **[CHICAGO HUMAN RHYTHM PROJECT](https://www.chicagotap.org)** | **[Performing Arts Administrative Intern](https://jobright.ai/jobs/info/6b297e558adab3bec56163fa?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 21 |
-| **[Glacial Lakes Energy, LLC](http://glaciallakesenergy.com/)** | **[Engineering/Project Management Intern - Watertown, SD](https://jobright.ai/jobs/info/6b297cd86b78cb6383712020?utm_campaign=1050&utm_source=git)** | Watertown, SD, United States | On Site | Dec 21 |
-| ↳ | **[Engineering/Project Management Intern - Mina/Aberdeen, SD](https://jobright.ai/jobs/info/6b297ccbb389ac6326acd9c5?utm_campaign=1050&utm_source=git)** | Mina, SD, United States | On Site | Dec 21 |
-| **[Mercedes-Benz in the UK](https://www.mercedes-benz.co.uk)** | **[AI Program Manager Intern](https://jobright.ai/jobs/info/6b297c306b78cb6383711f89?utm_campaign=1050&utm_source=git)** | San Jose, CA, United States | On Site | Dec 21 |
-| **[Trane Technologies](https://www.tranetechnologies.com)** | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6adab392950ef68d51859dce?utm_campaign=1050&utm_source=git)** | Willowbrook, IL, United States | On Site | Dec 21 |
-| ↳ | **[2027 Construction Project Management Intern-1](https://jobright.ai/jobs/info/6aee0890c7498922fe0c7145?utm_campaign=1050&utm_source=git)** | Ashland, VA, United States | On Site | Dec 21 |
-| ↳ | **[2027 Construction Project Management Intern](https://jobright.ai/jobs/info/6acd3130ddd23cce28a1125b?utm_campaign=1050&utm_source=git)** | Miramar, FL, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
