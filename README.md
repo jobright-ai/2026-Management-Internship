@@ -57,9 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Ascension](https://healthcare.ascension.org)** | **[Deployment Intern](https://jobright.ai/jobs/info/6b2b6dedf7e7f735c23b3876?utm_campaign=1050&utm_source=git)** | St. Louis, MO, United States | Remote | Dec 22 |
 | **[St. Luke's Health System](https://www.stlukesonline.org)** | **[Intern-Business Operations & Department Support   -   161680](https://jobright.ai/jobs/info/6b2b4c251a265ccf836e795e?utm_campaign=1050&utm_source=git)** | Boise, ID, United States | On Site | Dec 22 |
 | **[FTI](https://www.faithtechinc.com)** | **[BT PPM Internships -Summer 2027](https://jobright.ai/jobs/info/6b2b32a2f7e7f735c23b2e46?utm_campaign=1050&utm_source=git)** | Menasha, WI, United States | On Site | Dec 22 |
-| ↳ | **[BT Project Management Internship -Summer 2027](https://jobright.ai/jobs/info/6b2b05f790afa188b0bd0457?utm_campaign=1050&utm_source=git)** | Menasha, WI, United States | On Site | Dec 22 |
 | **[Self-Help Credit Union](https://www.self-help.org/)** | **[Real Estate Project Management Intern](https://jobright.ai/jobs/info/6b2b12d10f76006e96e0ed03?utm_campaign=1050&utm_source=git)** | Oakland, CA, United States | On Site | Dec 22 |
 | **[Lawndale Christian Health Center](https://lawndale.org)** | **[Clinic Operations Intern](https://jobright.ai/jobs/info/6b2a8ffbfa9450e2fd07a292?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
 | ↳ | **[Clinic Operations Intern](https://jobright.ai/jobs/info/6b2a8fe7fa9450e2fd07a285?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
@@ -87,7 +87,7 @@ For a complete list, click the following sortable link below:
 | **[MaRS Discovery District](http://marsdd.com)** | **[Intern, Venture & Ecosystem - Summer 2027](https://jobright.ai/jobs/info/6b2aff00fa9450e2fd07dca6?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
 | **[Turner Construction Company](http://www.turnerconstruction.com)** | **[Summer 2027 Supply Chain Intern - Cincinnati](https://jobright.ai/jobs/info/6b2afb010ca95bbbff87f190?utm_campaign=1050&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 22 |
 | **[Bird Construction](https://www.bird.ca/)** | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b204c54e336e7f922a2c496?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 22 |
-| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2980ed095adb918529215c?utm_campaign=1050&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 22 |
+| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2ae1b80ca95bbbff87e33e?utm_campaign=1050&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 22 |
 | **[Vallourec - North America](http://www.vallourec.com/)** | **[Supply Chain Planning & Business Intelligence Intern](https://jobright.ai/jobs/info/6b2ab7de0f76006e96e0bf34?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 22 |
 | ↳ | **[Supply Chain Planning & Analytics Intern](https://jobright.ai/jobs/info/6b2ab7a990afa188b0bcd907?utm_campaign=1050&utm_source=git)** | Houston, TX, United States | On Site | Dec 22 |
 | **[Crane Company](http://www.craneco.com/index.html)** | **[Operations Analyst Intern](https://jobright.ai/jobs/info/6b2afa910f76006e96e0e50d?utm_campaign=1050&utm_source=git)** | Lynnwood, WA, United States | On Site | Dec 22 |
@@ -121,14 +121,14 @@ For a complete list, click the following sortable link below:
 | **[KSM (Katz, Sapper & Miller)](http://www.ksmcpa.com)** | **[Office Administration Intern (Seasonal)](https://jobright.ai/jobs/info/6b2aacd5fa9450e2fd07b063?utm_campaign=1050&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 22 |
 | **[Children's Healthcare of Atlanta](http://www.choa.org)** | **[Strategic Planning Intern-2](https://jobright.ai/jobs/info/6b21c814f16ddea9fb4c2ba1?utm_campaign=1050&utm_source=git)** | Brookhaven, GA, United States | On Site | Dec 22 |
 | **[Faxon Machining](https://www.faxon-machining.com/)** | **[Supply Chain Co-Op](https://jobright.ai/jobs/info/6b05a4010a025d0ca4ff40a8?utm_campaign=1050&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 22 |
-| **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 22 |
-| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 22 |
+| **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 22 |
+| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 22 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer  - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months)](https://jobright.ai/jobs/info/6b2aa38e0ca95bbbff87c0b8?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Project Controls PP&C Intern  (Masters level)](https://jobright.ai/jobs/info/6b20c229b60c288f0739e019?utm_campaign=1050&utm_source=git)** | Rosemont, IL, United States | On Site | Dec 22 |
 | **[Altria](http://www.altria.com)** | **[Accelerated Business Solutions Internship - Strategy, Innovation & Business Transformation](https://jobright.ai/jobs/info/6b2aa4be2c400b47be4a1c8e?utm_campaign=1050&utm_source=git)** | Richmond, VA, United States | On Site | Dec 22 |
-| **[J.B. Hunt Transport Services, Inc.](http://www.jbhunt.com)** | **[Operations Internship, Spring 2027](https://jobright.ai/jobs/info/6b131bff1d0a5ca530b40a35?utm_campaign=1050&utm_source=git)** | Chester, NY, United States | On Site | Dec 22 |
+| **[J.B. Hunt Transport Services, Inc.](http://www.jbhunt.com)** | **[Operations Internship, Spring 2027](https://jobright.ai/jobs/info/6b0dccebf91499900ee598f5?utm_campaign=1050&utm_source=git)** | York, Pennsylvania, United States | On Site | Dec 22 |
 | ↳ | **[Operations Internship Spring 2027](https://jobright.ai/jobs/info/6b2aa39890afa188b0bccf2c?utm_campaign=1050&utm_source=git)** | Selma, CA, United States | On Site | Dec 22 |
-| ↳ | **[Operations Internship, Spring 2027](https://jobright.ai/jobs/info/6b0dccebf91499900ee598f5?utm_campaign=1050&utm_source=git)** | York, Pennsylvania, United States | On Site | Dec 22 |
+| ↳ | **[Operations Internship, Spring 2027](https://jobright.ai/jobs/info/6b131bff1d0a5ca530b40a35?utm_campaign=1050&utm_source=git)** | Chester, NY, United States | On Site | Dec 22 |
 | **[Griffis Residential](https://griffisresidential.com/)** | **[Property Management Summer Internship](https://jobright.ai/jobs/info/6aa85041654b2a9424cfbf4a?utm_campaign=1050&utm_source=git)** | Dallas, TX, United States | On Site | Dec 22 |
 | ↳ | **[Property Management Summer Internship](https://jobright.ai/jobs/info/6aa85044a77a53f5a157894a?utm_campaign=1050&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 22 |
 | ↳ | **[Property Management Summer Internship](https://jobright.ai/jobs/info/6aa86c51a77a53f5a15795b7?utm_campaign=1050&utm_source=git)** | Anaheim, CA, United States | On Site | Dec 22 |
