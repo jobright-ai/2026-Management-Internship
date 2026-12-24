@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Solvyr](https://solvyr.com)** | **[Supply Chain & Operations Intern](https://jobright.ai/jobs/info/6b2d942e1ed0bb0535071b63?utm_campaign=1050&utm_source=git)** | Sidney, OH, United States | On Site | Dec 24 |
+| **[The Wonderful Company](http://www.wonderful.com/)** | **[Wonderful CSR Internship, Strategy](https://jobright.ai/jobs/info/6b2d85ab01d02c0be7f12f81?utm_campaign=1050&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 24 |
 | **[Cooperstown All Star Village](https://cooperstown.com)** | **[Operations Intern 2027](https://jobright.ai/jobs/info/6b2d81cc236dc79e96def0f9?utm_campaign=1050&utm_source=git)** | Canton, OH, United States | On Site | Dec 24 |
 | **[Chartway Credit Union](https://chartway.com)** | **[Summer Internship - Competitive Intelligence](https://jobright.ai/jobs/info/6b2d7af71ed0bb05350717ff?utm_campaign=1050&utm_source=git)** | South Jordan, UT, United States | On Site | Dec 24 |
 | ↳ | **[Summer Internship - Project Manager](https://jobright.ai/jobs/info/6b2d7af2baa602310700ce3c?utm_campaign=1050&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 24 |
@@ -71,13 +73,13 @@ For a complete list, click the following sortable link below:
 | **[ANDRITZ](http://www.andritz.com)** | **[Procurement Internship (May 2027)](https://jobright.ai/jobs/info/6b2d5ae71ed0bb053507115a?utm_campaign=1050&utm_source=git)** | Pointe-Claire, QC, Canada | Hybrid | Dec 24 |
 | **[Encore](https://www.encoreglobal.com/)** | **[IT Project Management Intern - Summer 2027](https://jobright.ai/jobs/info/6af3ceeef6053e296fc80182?utm_campaign=1050&utm_source=git)** | Coppell, TX, United States | On Site | Dec 24 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Corporate Development MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b076f946c5083822fdc9a97?utm_campaign=1050&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 24 |
-| **[Mercury Systems](http://www.mrcy.com)** | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc6c8373339662c7724070?utm_campaign=1050&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 24 |
-| ↳ | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc05647119e56191ceae08?utm_campaign=1050&utm_source=git)** | Hudson, NH, United States | On Site | Dec 24 |
-| **[McCain Foods](http://www.mccain.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ad8c483e4b94611ab84ee0b?utm_campaign=1050&utm_source=git)** | Florenceville-Bristol, NB, Canada | Hybrid | Dec 24 |
-| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ad8c4ab950ef68d51849f1f?utm_campaign=1050&utm_source=git)** | Oakbrook Terrace, IL, United States | Hybrid | Dec 24 |
+| **[Mercury Systems](http://www.mrcy.com)** | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc0554b23c6fb2b81a4adb?utm_campaign=1050&utm_source=git)** | Hudson, NH, United States | On Site | Dec 24 |
+| ↳ | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc6c8373339662c7724070?utm_campaign=1050&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 24 |
+| **[McCain Foods](http://www.mccain.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ad8c4ab950ef68d51849f1f?utm_campaign=1050&utm_source=git)** | Oakbrook Terrace, IL, United States | Hybrid | Dec 24 |
+| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ad8c483e4b94611ab84ee0b?utm_campaign=1050&utm_source=git)** | Florenceville-Bristol, NB, Canada | Hybrid | Dec 24 |
 | **[Winter Construction](https://winter-construction.com)** | **[Intern/Co-Op - Summer 2027](https://jobright.ai/jobs/info/6aa44351c1928370a285d503?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 24 |
-| **[BMO](http://www.bmo.com)** | **[Private Wealth Administrative Assistant, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b21853e1622c669628fb4ca?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 24 |
-| ↳ | **[Private Wealth Administrative Assistant, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0d0a27621caf01dbd9aef1?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 24 |
+| **[BMO](http://www.bmo.com)** | **[Private Wealth Administrative Assistant, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0d0a27621caf01dbd9aef1?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 24 |
+| ↳ | **[Private Wealth Administrative Assistant, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b21853e1622c669628fb4ca?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 24 |
 | ↳ | **[Private Wealth Administrative Assistant - Oakville, Summer 2027 (Co-op/Internship) - 4 months](https://jobright.ai/jobs/info/6b0d0a31621caf01dbd9aefe?utm_campaign=1050&utm_source=git)** | Oakville, ON, Canada | On Site | Dec 24 |
 | **[TikTok](https://www.tiktok.com)** | **[Creator Network Management Project Intern (TikTok LIVE-AMS) - 2027 Start](https://jobright.ai/jobs/info/6b27ca10095adb918528c187?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start](https://jobright.ai/jobs/info/6b298cf1095adb918529262b?utm_campaign=1050&utm_source=git)** | Los Angeles, United States | On Site | Dec 24 |
@@ -94,8 +96,8 @@ For a complete list, click the following sortable link below:
 | **[Moss](https://mosscm.com/)** | **[CM South Florida Internship: Summer 2027](https://jobright.ai/jobs/info/6aa09608ea127c37946980de?utm_campaign=1050&utm_source=git)** | Florida, United States | On Site | Dec 24 |
 | **[Republic Services](http://www.republicservices.com)** | **[MBA Intern](https://jobright.ai/jobs/info/6abdf361064da25272dff780?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Bird Construction](https://www.bird.ca/)** | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b21a4dd3313803f2057f851?utm_campaign=1050&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 24 |
-| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2b1af30ca95bbbff87fc29?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 24 |
 | ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2d32af1ed0bb0535070782?utm_campaign=1050&utm_source=git)** | Kelowna, BC, Canada | On Site | Dec 24 |
+| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2b1af30ca95bbbff87fc29?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 24 |
 | **[Republic Services](http://www.republicservices.com)** | **[MBA Intern](https://jobright.ai/jobs/info/6aab7a8640807b73bd3950d1?utm_campaign=1050&utm_source=git)** | Rahway, NJ, United States | On Site | Dec 24 |
 | ↳ | **[MBA Intern](https://jobright.ai/jobs/info/6aa8bd6983a6750b1adf9fd8?utm_campaign=1050&utm_source=git)** | Louisville, KY, United States | On Site | Dec 24 |
 | ↳ | **[MBA Intern](https://jobright.ai/jobs/info/6aaa7e4a8e1bf0f764af4f51?utm_campaign=1050&utm_source=git)** | Detroit, MI, United States | On Site | Dec 24 |
@@ -110,7 +112,7 @@ For a complete list, click the following sortable link below:
 | **[Koch](https://www.kochinc.com)** | **[Supply Chain Summer Internship 2027](https://jobright.ai/jobs/info/6afd432bc9f7ca2bdfb21231?utm_campaign=1050&utm_source=git)** | Little Falls, Minnesota, United States | On Site | Dec 24 |
 | **[ASML](https://www.asml.com)** | **[Internship - Sustaining Operations & Digital Solutions Specialist](https://jobright.ai/jobs/info/6b2bea763e6a59afa76c9f10?utm_campaign=1050&utm_source=git)** | Chandler, AZ, United States | On Site | Dec 24 |
 | **[Egan Company](https://www.eganco.com/)** | **[Assistant Project Manager Intern (InterClad) - Summer 2027](https://jobright.ai/jobs/info/6af3443ff6053e296fc7aa59?utm_campaign=1050&utm_source=git)** | Champlin, MN, United States | On Site | Dec 24 |
-| **[RaceTrac](http://www.racetrac.com/)** | **[Facilities Management Intern](https://jobright.ai/jobs/info/6b10722c2359c0f0a54ebdaf?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 24 |
+| **[RaceTrac](http://www.racetrac.com/)** | **[Facilities Management Intern](https://jobright.ai/jobs/info/6b106e71311724ec505f96d9?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 24 |
 | **[Sierra Space](https://sierraspace.com)** | **[2027 Summer Internship - Real Estate](https://jobright.ai/jobs/info/6b2d242001d02c0be7f11a4c?utm_campaign=1050&utm_source=git)** | Louisville, Colorado, United States | On Site | Dec 24 |
 | **[Meta](https://www.meta.com)** | **[Technical Program Manager Intern, Reality Labs — 2027](https://jobright.ai/jobs/info/6b0e63bb7e6652edfa94a51e?utm_campaign=1050&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 24 |
 | **[Intuit](https://www.intuit.com)** | **[Summer 2027: MBA Business Operations Intern, Consumer Group](https://jobright.ai/jobs/info/6abbee43d6acfd3dd29facce?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 24 |
@@ -140,9 +142,9 @@ For a complete list, click the following sortable link below:
 | **[Eaton](https://www.eaton.com/br/pt-br.html)** | **[Supply Chain Management Intern](https://jobright.ai/jobs/info/6b0ec8a69494bbeafd9ad840?utm_campaign=1050&utm_source=git)** | Davenport, IA, United States | On Site | Dec 24 |
 | **[Colliers](http://www.colliers.com)** | **[Summer Intern](https://jobright.ai/jobs/info/6af4ef3ccbd2ee75d155e8b9?utm_campaign=1050&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 24 |
 | **[Fluor Corporation](http://www.fluor.com)** | **[Project Controls Tech - Summer Internship - Ohio (Centrus))](https://jobright.ai/jobs/info/6b2ca4e67906d2159fe4bf5a?utm_campaign=1050&utm_source=git)** | Piketon, OH, United States | On Site | Dec 23 |
-| ↳ | **[Project Controls Tech - Summer Internship (SRPPF)](https://jobright.ai/jobs/info/6b2ca505c59bb841665feb7b?utm_campaign=1050&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
 | ↳ | **[Business Strategy - Summer Internship (Centrus)](https://jobright.ai/jobs/info/6b2ca50a7906d2159fe4bf8c?utm_campaign=1050&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
 | ↳ | **[Subcontracts - Summer Internship (Centrus)](https://jobright.ai/jobs/info/6b2ca4dd3e6a59afa76cedaa?utm_campaign=1050&utm_source=git)** | Greenville, SC, United States | On Site | Dec 23 |
+| ↳ | **[Project Controls Tech - Summer Internship (SRPPF)](https://jobright.ai/jobs/info/6b2ca505c59bb841665feb7b?utm_campaign=1050&utm_source=git)** | Aiken, SC, United States | On Site | Dec 23 |
 | **[ASICS America Corporation](https://www.asicsamerica.com)** | **[2027 Summer Internship - Operations Process Improvement Coordinator](https://jobright.ai/jobs/info/6b2c32628933287d3733885e?utm_campaign=1050&utm_source=git)** | Byhalia, MS, United States | On Site | Dec 23 |
 | **[The Waldinger Corporation](http://waldinger.com)** | **[Intern - Service Project Management](https://jobright.ai/jobs/info/6b2c539bc59bb841665fd486?utm_campaign=1050&utm_source=git)** | Kearney, NE, United States | On Site | Dec 23 |
 | **[GT's Living Foods](https://gtslivingfoods.com)** | **[Private Estate Operations Intern](https://jobright.ai/jobs/info/6b2c44cec59bb841665fcbed?utm_campaign=1050&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 23 |
@@ -153,8 +155,6 @@ For a complete list, click the following sortable link below:
 | **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Supply Chain Intern- Onsite](https://jobright.ai/jobs/info/6b2c33ff3e6a59afa76cc75f?utm_campaign=1050&utm_source=git)** | Des Plaines, IL, United States | On Site | Dec 23 |
 | **[Carr, Riggs & Ingram](https://www.cricpa.com/)** | **[Administrative Intern - Spring 2027 (Birmingham, AL)](https://jobright.ai/jobs/info/6b2c53da3e6a59afa76cd66e?utm_campaign=1050&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 23 |
 | **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Program Management Intern](https://jobright.ai/jobs/info/6b2c1ba57906d2159fe48cb8?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
-| ↳ | **[Clinical Operations Vendor Management Intern](https://jobright.ai/jobs/info/6b2c124b3e6a59afa76cb3bf?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
-| ↳ | **[Program & Portfolio Management Intern](https://jobright.ai/jobs/info/6b2c12533e6a59afa76cb3cc?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
 | ↳ | **[Commercial Field Operations Intern](https://jobright.ai/jobs/info/6b2c1b9cb9c5ea21ace0b21d?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
-| **[Insight](http://www.insight.com)** | **[Workspace Al Change Management Intern](https://jobright.ai/jobs/info/6b2bfc463e6a59afa76ca95e?utm_campaign=1050&utm_source=git)** | Chandler, AZ, United States | On Site | Dec 23 |
+| ↳ | **[Program & Portfolio Management Intern](https://jobright.ai/jobs/info/6b2c12533e6a59afa76cb3cc?utm_campaign=1050&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
