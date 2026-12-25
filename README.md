@@ -57,12 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[BAE Systems](http://www.baesystems.com)** | **[Supply Chain Intern III (Summer 2027), Greenlawn, NY](https://jobright.ai/jobs/info/6b08dbf0aa59d5ea1da529a9?utm_campaign=1050&utm_source=git)** | Greenlawn, NY, United States | On Site | Dec 24 |
-| ↳ | **[Program Management Intern III (Summer 2027) - Wayne, NJ](https://jobright.ai/jobs/info/6b08dbf858da992a6cc0d8b2?utm_campaign=1050&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 24 |
-| ↳ | **[Supply Chain Intern III (Summer 2027) - Wayne, NJ](https://jobright.ai/jobs/info/6b08dc020bd5d5fe945f5ac8?utm_campaign=1050&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 24 |
+| **[BAE Systems](http://www.baesystems.com)** | **[Program Management Intern III (Summer 2027) - Wayne, NJ](https://jobright.ai/jobs/info/6ae3df37d7424a2a828e38a4?utm_campaign=1050&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 24 |
+| ↳ | **[Supply Chain Intern III (Summer 2027) - Wayne, NJ](https://jobright.ai/jobs/info/6b08ea53aa59d5ea1da52bc1?utm_campaign=1050&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 24 |
+| ↳ | **[Supply Chain Intern III (Summer 2027), Greenlawn, NY](https://jobright.ai/jobs/info/6b08ea6dcc765a1208d9d85c?utm_campaign=1050&utm_source=git)** | Greenlawn, NY, United States | On Site | Dec 24 |
+| **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 24 |
+| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 24 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[MBA Intern, Platform Strategy (Summer 2027)](https://jobright.ai/jobs/info/6af624538cc703bba47b0429?utm_campaign=1050&utm_source=git)** | Redwood City, CA, United States | Hybrid | Dec 24 |
 | **[Amazon](https://amazon.com)** | **[Flow Lead, OB Sort, NACF - Central Flow](https://jobright.ai/jobs/info/6b2d6004c470f06583e48df9?utm_campaign=1050&utm_source=git)** | Nashville, TN, United States | On Site | Dec 24 |
-| **[Primergy](https://www.primergypower.com)** | **[Project Development Intern](https://jobright.ai/jobs/info/6b2d96ad01d02c0be7f13110?utm_campaign=1050&utm_source=git)** | Oakland, CA, United States | Remote | Dec 24 |
+| **[Primergy](https://www.primergypower.com)** | **[Project Development Intern](https://jobright.ai/jobs/info/6b2d96b8baa602310700d21b?utm_campaign=1050&utm_source=git)** | Oakland, CA, United States | Remote | Dec 24 |
 | **[Aecon Group Inc.](http://www.aecon.com/)** | **[Project Coordinator - Co op Job Details / Aecon](https://jobright.ai/jobs/info/6b2bc4953e6a59afa76c9445?utm_campaign=1050&utm_source=git)** | Pickering, ON, Canada | On Site | Dec 24 |
 | ↳ | **[Project Coordinator - Co op](https://jobright.ai/jobs/info/6b2562768c05d77f412645cb?utm_campaign=1050&utm_source=git)** | Pickering, ON, Canada | On Site | Dec 24 |
 | **[Chartway Credit Union](https://chartway.com)** | **[Summer Internship - Project Manager](https://jobright.ai/jobs/info/6b2d7af2baa602310700ce3c?utm_campaign=1050&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 24 |
@@ -77,8 +79,8 @@ For a complete list, click the following sortable link below:
 | **[ANDRITZ](http://www.andritz.com)** | **[Procurement Internship (May 2027)](https://jobright.ai/jobs/info/6b2d5ae71ed0bb053507115a?utm_campaign=1050&utm_source=git)** | Pointe-Claire, QC, Canada | Hybrid | Dec 24 |
 | **[Encore](https://www.encoreglobal.com/)** | **[IT Project Management Intern - Summer 2027](https://jobright.ai/jobs/info/6af3ceeef6053e296fc80182?utm_campaign=1050&utm_source=git)** | Coppell, TX, United States | On Site | Dec 24 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Corporate Development MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b076f946c5083822fdc9a97?utm_campaign=1050&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 24 |
-| **[Mercury Systems](http://www.mrcy.com)** | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc6c8373339662c7724070?utm_campaign=1050&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 24 |
-| ↳ | **[2027 Operations Intern](https://jobright.ai/jobs/info/6abc0554b23c6fb2b81a4adb?utm_campaign=1050&utm_source=git)** | Hudson, NH, United States | On Site | Dec 24 |
+| **[Mercury Systems](http://www.mrcy.com)** | **[2027 Operations Intern](https://jobright.ai/jobs/info/6aa9ef153387a3d9b67d80e3?utm_campaign=1050&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 24 |
+| ↳ | **[2027 Operations Intern](https://jobright.ai/jobs/info/6aa9f6f86d0edc2d91b0ccb5?utm_campaign=1050&utm_source=git)** | Hudson, NH, United States | On Site | Dec 24 |
 | **[McCain Foods](http://www.mccain.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ad8c4ab950ef68d51849f1f?utm_campaign=1050&utm_source=git)** | Oakbrook Terrace, IL, United States | Hybrid | Dec 24 |
 | ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ad8c483e4b94611ab84ee0b?utm_campaign=1050&utm_source=git)** | Florenceville-Bristol, NB, Canada | Hybrid | Dec 24 |
 | **[Winter Construction](https://winter-construction.com)** | **[Intern/Co-Op - Summer 2027](https://jobright.ai/jobs/info/6aa44351c1928370a285d503?utm_campaign=1050&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 24 |
@@ -99,9 +101,9 @@ For a complete list, click the following sortable link below:
 | **[Republic Services](http://www.republicservices.com)** | **[MBA Intern](https://jobright.ai/jobs/info/6aab7a614be87a72913a4743?utm_campaign=1050&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 24 |
 | **[Moss](https://mosscm.com/)** | **[CM South Florida Internship: Summer 2027](https://jobright.ai/jobs/info/6aa09608ea127c37946980de?utm_campaign=1050&utm_source=git)** | Florida, United States | On Site | Dec 24 |
 | **[Republic Services](http://www.republicservices.com)** | **[MBA Intern](https://jobright.ai/jobs/info/6abdf361064da25272dff780?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
-| **[Bird Construction](https://www.bird.ca/)** | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b09e896b80cc2b409d861bd?utm_campaign=1050&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 24 |
-| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2b1af30ca95bbbff87fc29?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 24 |
-| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2d32af1ed0bb0535070782?utm_campaign=1050&utm_source=git)** | Kelowna, BC, Canada | On Site | Dec 24 |
+| **[Bird Construction](https://www.bird.ca/)** | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2d32af1ed0bb0535070782?utm_campaign=1050&utm_source=git)** | Kelowna, BC, Canada | On Site | Dec 24 |
+| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b2ae1b80ca95bbbff87e33e?utm_campaign=1050&utm_source=git)** | Mississauga, ON, Canada | On Site | Dec 24 |
+| ↳ | **[Student Project Coordinator](https://jobright.ai/jobs/info/6b204c54e336e7f922a2c496?utm_campaign=1050&utm_source=git)** | Edmonton, AB, Canada | On Site | Dec 24 |
 | **[Republic Services](http://www.republicservices.com)** | **[MBA Intern](https://jobright.ai/jobs/info/6aab7a8640807b73bd3950d1?utm_campaign=1050&utm_source=git)** | Rahway, NJ, United States | On Site | Dec 24 |
 | ↳ | **[MBA Intern](https://jobright.ai/jobs/info/6aa8bd6983a6750b1adf9fd8?utm_campaign=1050&utm_source=git)** | Louisville, KY, United States | On Site | Dec 24 |
 | ↳ | **[MBA Intern](https://jobright.ai/jobs/info/6aaa7e4a8e1bf0f764af4f51?utm_campaign=1050&utm_source=git)** | Detroit, MI, United States | On Site | Dec 24 |
@@ -124,8 +126,8 @@ For a complete list, click the following sortable link below:
 | **[Zipline](https://www.zipline.com)** | **[Global Supply Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6a84815f58ded76ad8fe7960?utm_campaign=1050&utm_source=git)** | South San Francisco, CA, United States | On Site | Dec 24 |
 | **[Milliken & Company](http://www.milliken.com/en-us/)** | **[Global Sourcing Intern](https://jobright.ai/jobs/info/6b10bebd277b2b5c22f49462?utm_campaign=1050&utm_source=git)** | Spartanburg, SC, United States | On Site | Dec 24 |
 | **[7-Eleven](http://www.7-eleven.com)** | **[Area Leader Trainee Intern](https://jobright.ai/jobs/info/6b1a95d5c431073053250ae1?utm_campaign=1050&utm_source=git)** | Bolingbrook, IL, United States | On Site | Dec 24 |
-| **[Clarios](https://www.clarios.com/)** | **[Capital Projects Intern - St Joseph, MO DAP (Summer 2027)](https://jobright.ai/jobs/info/6b1055ed6aaa284d4e200dd0?utm_campaign=1050&utm_source=git)** | Saint Joseph, MO, United States | On Site | Dec 24 |
-| ↳ | **[Operations Excellence Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3982b4ac248020e8d2ad3?utm_campaign=1050&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 24 |
+| **[Clarios](https://www.clarios.com/)** | **[Operations Excellence Intern (Summer 2027)](https://jobright.ai/jobs/info/6af3982b4ac248020e8d2ad3?utm_campaign=1050&utm_source=git)** | Milwaukee, WI, United States | Hybrid | Dec 24 |
+| ↳ | **[Capital Projects Intern - St Joseph, MO DAP (Summer 2027)](https://jobright.ai/jobs/info/6b1055ed6aaa284d4e200dd0?utm_campaign=1050&utm_source=git)** | Saint Joseph, MO, United States | On Site | Dec 24 |
 | **[Mondelēz International](https://www.mondelezinternational.com/)** | **[Logistics Operations Intern](https://jobright.ai/jobs/info/6b1065322359c0f0a54eb546?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 24 |
 | **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Summer ’27 Intern - Capital Projects](https://jobright.ai/jobs/info/6ab696fdd85922de20ce568c?utm_campaign=1050&utm_source=git)** | Frisco, TX, United States | On Site | Dec 24 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Operations Intern (Summer 2027)](https://jobright.ai/jobs/info/6ad7c66667bec1d0d9c78ce1?utm_campaign=1050&utm_source=git)** | Westerville, OH, United States | On Site | Dec 24 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Aecon Group Inc.](http://www.aecon.com/)** | **[Project Coordinator, Co-op](https://jobright.ai/jobs/info/6b2d8366c470f06583e493e0?utm_campaign=1050&utm_source=git)** | Hamilton, ON, Canada | On Site | Dec 23 |
 | **[Banner Engineering](https://www.bannerengineering.com/us/en.html)** | **[Operations Program Analyst Intern](https://jobright.ai/jobs/info/6b2c33b23e6a59afa76cc74c?utm_campaign=1050&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 23 |
 | **[Emerson Collective](http://emersoncollective.com)** | **[Summer Intern, Technology: Enterprise Platforms and Data](https://jobright.ai/jobs/info/6b1b7e5aa4269d0b6f8835ba?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[Neurocrine Biosciences](http://www.neurocrine.com)** | **[Commercial Program Management Intern](https://jobright.ai/jobs/info/6b2c5471b9c5ea21ace0cf34?utm_campaign=1050&utm_source=git)** | San Diego Metropolitan Area, United States | On Site | Dec 23 |
-| **[WhiteOptics LLC](https://www.whiteoptics.com)** | **[Supply Chain Intern- Onsite](https://jobright.ai/jobs/info/6b2c33ff3e6a59afa76cc75f?utm_campaign=1050&utm_source=git)** | Des Plaines, IL, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
