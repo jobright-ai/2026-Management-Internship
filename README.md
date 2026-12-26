@@ -57,9 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Anduril Industries](https://www.anduril.com)** | **[2027 Supply Chain Intern](https://jobright.ai/jobs/info/6ac00362d9621c5b28395d6e?utm_campaign=1050&utm_source=git)** | Ashville, OH, United States | On Site | Dec 25 |
+| **[Progress Rail, A Caterpillar Company](http://www.progressrail.com/)** | **[Summer 2027 Logistics Intern](https://jobright.ai/jobs/info/6af78e3f41166cab7564cc7a?utm_campaign=1050&utm_source=git)** | Belton, MO, United States | On Site | Dec 25 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Strategic Operations Intern, Summer 2027](https://jobright.ai/jobs/info/6b0a1ec362c6023db3023935?utm_campaign=1050&utm_source=git)** | Arlington, VA, United States | Hybrid | Dec 25 |
-| **[LuMATH](https://www.lumath.com)** | **[Corporate Strategy Intern](https://jobright.ai/jobs/info/6b2f112c76ff64cd1eb48a14?utm_campaign=1050&utm_source=git)** | United States | On Site | Dec 25 |
-| **[BAE Systems](http://www.baesystems.com)** | **[DoW SkillBridge Program – Project Manager – Ft. Walton Beach, FL](https://jobright.ai/jobs/info/6b1c6a46f37a0e9d31bf76e7?utm_campaign=1050&utm_source=git)** | Fort Walton Beach, FL, United States | On Site | Dec 25 |
+| ↳ | **[DoW SkillBridge Program – Project Manager – Ft. Walton Beach, FL](https://jobright.ai/jobs/info/6b1c6a46f37a0e9d31bf76e7?utm_campaign=1050&utm_source=git)** | Fort Walton Beach, FL, United States | On Site | Dec 25 |
 | ↳ | **[DoW SkillBridge Program – Project Manager – Ft. Walton Beach, FL](https://jobright.ai/jobs/info/6b1c69034818b9566e319f76?utm_campaign=1050&utm_source=git)** | Fort Walton Beach, FL, United States | On Site | Dec 25 |
 | **[L3Harris Technologies](https://www.l3harris.com)** | **[Intern, Supply Chain Management (Melbourne, FL)](https://jobright.ai/jobs/info/6b12e48327e95e21ac714acf?utm_campaign=1050&utm_source=git)** | Melbourne, FL, United States | On Site | Dec 25 |
 | **[Ingredion Incorporated](http://ingredion.com)** | **[Global Strategy MBA Intern](https://jobright.ai/jobs/info/6b12065159467c9f3c098e9e?utm_campaign=1050&utm_source=git)** | Westchester, IL, United States | Hybrid | Dec 25 |
@@ -100,7 +101,7 @@ For a complete list, click the following sortable link below:
 | **[McKesson](http://www.mckesson.com)** | **[Operations Intern - Summer 2027 - West Sacramento, CA](https://jobright.ai/jobs/info/6af348e080020ca3a8973f62?utm_campaign=1050&utm_source=git)** | West Sacramento, CA, United States | On Site | Dec 25 |
 | **[Center for Reproductive Rights](https://reproductiverights.org/)** | **[Externship, Office of the President, Spring 2027](https://jobright.ai/jobs/info/6b1190ff3a8d78505c9bbeb5?utm_campaign=1050&utm_source=git)** | New York, United States | On Site | Dec 25 |
 | **[Republic Services](http://www.republicservices.com)** | **[MBA Intern](https://jobright.ai/jobs/info/6aa8c1c83387a3d9b67d3034?utm_campaign=1050&utm_source=git)** | Corpus Christi, TX, United States | On Site | Dec 25 |
-| **[Americold Logistics, LLC.](http://americold.com)** | **[Warehouse Operations Intern- Cheapeake](https://jobright.ai/jobs/info/6ada2482950ef68d518545b0?utm_campaign=1050&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 25 |
+| **[Americold Logistics, LLC.](http://americold.com)** | **[Warehouse Operations Intern- Cheapeake](https://jobright.ai/jobs/info/6ada1b5454bbabbab0712a1d?utm_campaign=1050&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 25 |
 | **[Intuit](https://www.intuit.com)** | **[Summer 2027: MBA Strategic Finance Intern, Consumer Group](https://jobright.ai/jobs/info/6abc0993d6acfd3dd29fbb3c?utm_campaign=1050&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 25 |
 | **[ICS](https://www.ics-builds.com )** | **[Project Management Intern](https://jobright.ai/jobs/info/6ad7eb91e4b94611ab84a4fb?utm_campaign=1050&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 25 |
 | **[Pappas Restaurants, Inc.](https://www.pappas.com)** | **[Restaurant Manager Intern](https://jobright.ai/jobs/info/6ad9f1c203d2da75289107f6?utm_campaign=1050&utm_source=git)** | Pharr, TX, United States | On Site | Dec 25 |
@@ -143,11 +144,11 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 24 |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[MBA Intern, Platform Strategy (Summer 2027)](https://jobright.ai/jobs/info/6af624538cc703bba47b0429?utm_campaign=1050&utm_source=git)** | Redwood City, CA, United States | Hybrid | Dec 24 |
 | **[Amazon](https://amazon.com)** | **[Flow Lead, OB Sort, NACF - Central Flow](https://jobright.ai/jobs/info/6b2d6004c470f06583e48df9?utm_campaign=1050&utm_source=git)** | Nashville, TN, United States | On Site | Dec 24 |
-| **[Primergy](https://www.primergypower.com)** | **[Project Development Intern](https://jobright.ai/jobs/info/6b2d96ad01d02c0be7f13110?utm_campaign=1050&utm_source=git)** | Oakland, CA, United States | Remote | Dec 24 |
-| **[ASML](https://www.asml.com)** | **[Internship - Logistics Time Studies](https://jobright.ai/jobs/info/6b2f235a4eb7c84abdda9217?utm_campaign=1050&utm_source=git)** | Wilton, CT, United States | On Site | Dec 24 |
-| ↳ | **[Internship- Logistics Time Studies](https://jobright.ai/jobs/info/6b2f235c241a73c892d43f0e?utm_campaign=1050&utm_source=git)** | Wilton, CT, United States | On Site | Dec 24 |
-| **[Aecon Group Inc.](http://www.aecon.com/)** | **[Project Coordinator - Co op](https://jobright.ai/jobs/info/6b2562768c05d77f412645cb?utm_campaign=1050&utm_source=git)** | Pickering, ON, Canada | On Site | Dec 24 |
-| ↳ | **[Project Coordinator - Co op Job Details / Aecon](https://jobright.ai/jobs/info/6b2bc4953e6a59afa76c9445?utm_campaign=1050&utm_source=git)** | Pickering, ON, Canada | On Site | Dec 24 |
+| **[Primergy](https://www.primergypower.com)** | **[Project Development Intern](https://jobright.ai/jobs/info/6b2d96b8baa602310700d21b?utm_campaign=1050&utm_source=git)** | Oakland, CA, United States | Remote | Dec 24 |
+| **[ASML](https://www.asml.com)** | **[Internship- Logistics Time Studies](https://jobright.ai/jobs/info/6b2f235c241a73c892d43f0e?utm_campaign=1050&utm_source=git)** | Wilton, CT, United States | On Site | Dec 24 |
+| ↳ | **[Internship - Logistics Time Studies](https://jobright.ai/jobs/info/6b2f235a4eb7c84abdda9217?utm_campaign=1050&utm_source=git)** | Wilton, CT, United States | On Site | Dec 24 |
+| **[Aecon Group Inc.](http://www.aecon.com/)** | **[Project Coordinator - Co op Job Details / Aecon](https://jobright.ai/jobs/info/6b2bc4953e6a59afa76c9445?utm_campaign=1050&utm_source=git)** | Pickering, ON, Canada | On Site | Dec 24 |
+| ↳ | **[Project Coordinator - Co op](https://jobright.ai/jobs/info/6b2562768c05d77f412645cb?utm_campaign=1050&utm_source=git)** | Pickering, ON, Canada | On Site | Dec 24 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern - Supply Chain](https://jobright.ai/jobs/info/6b2b051d90afa188b0bd03ec?utm_campaign=1050&utm_source=git)** | Newtown Square, PA, United States | On Site | Dec 24 |
 | **[Chartway Credit Union](https://chartway.com)** | **[Summer Internship - Project Manager](https://jobright.ai/jobs/info/6b2d7af2baa602310700ce3c?utm_campaign=1050&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 24 |
 | ↳ | **[Summer Internship - Competitive Intelligence](https://jobright.ai/jobs/info/6b2d7af71ed0bb05350717ff?utm_campaign=1050&utm_source=git)** | South Jordan, UT, United States | On Site | Dec 24 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[First Citizens Bank](http://www.firstcitizens.com)** | **[2027 Summer Intern - Model Risk Mgt/Validation (Raleigh, NC)](https://jobright.ai/jobs/info/6b2d679fbaa602310700cb87?utm_campaign=1050&utm_source=git)** | Raleigh, NC, United States | Hybrid | Dec 24 |
 | **[PACCAR](http://www.paccar.com/)** | **[Operations Management Intern 1](https://jobright.ai/jobs/info/6af7df45cb5a5d4a77fc8ca5?utm_campaign=1050&utm_source=git)** | Chillicothe, OH, United States | On Site | Dec 24 |
 | **[Symbotic](https://www.symbotic.com)** | **[MBA Intern- Executive Projects](https://jobright.ai/jobs/info/6ad6725ee4b94611ab83ec86?utm_campaign=1050&utm_source=git)** | Wilmington, MA, United States | On Site | Dec 24 |
-| **[Motorola Solutions](http://www.motorolasolutions.com)** | **[Supply Chain Internship - Summer 2027 (Hybrid)](https://jobright.ai/jobs/info/6af4f7bb3a9a26aee70a236f?utm_campaign=1050&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
