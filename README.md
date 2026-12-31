@@ -57,9 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern - City Manager's Office](https://jobright.ai/jobs/info/6b3692544d43cd23618ce858?utm_campaign=1050&utm_source=git)** | Chico, CA, United States | On Site | Dec 31 |
 | **[Warrant](https://www.hellowarrant.com/)** | **[MBA Intern, Operations and Startup Ecosystem](https://jobright.ai/jobs/info/6b36c2b6dc2f7ffbf87d9126?utm_campaign=1050&utm_source=git)** | Durham, NC, United States | On Site | Dec 31 |
-| **[Stifel Financial Corp.](http://www.stifel.com)** | **[Branch Intern](https://jobright.ai/jobs/info/6b185e8a6e492f1d10aa8d22?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
-| ↳ | **[Branch Intern](https://jobright.ai/jobs/info/6b1b0622e958dcd034886b0d?utm_campaign=1050&utm_source=git)** | Garden City, NY, United States | On Site | Dec 31 |
+| **[Stifel Financial Corp.](http://www.stifel.com)** | **[Branch Intern](https://jobright.ai/jobs/info/6b1b0622e958dcd034886b0d?utm_campaign=1050&utm_source=git)** | Garden City, NY, United States | On Site | Dec 31 |
+| ↳ | **[Branch Intern](https://jobright.ai/jobs/info/6b185e8a6e492f1d10aa8d22?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
+| **[Merchants Distributors, LLC](https://www.mdi.com)** | **[Program Management Intern](https://jobright.ai/jobs/info/6b36c8d958d1f68124153de4?utm_campaign=1050&utm_source=git)** | Hickory, NC, United States | On Site | Dec 31 |
+| ↳ | **[Supply Chain Distribution Operations Intern](https://jobright.ai/jobs/info/6b36c89f4d43cd23618cf642?utm_campaign=1050&utm_source=git)** | Hickory, NC, United States | On Site | Dec 31 |
+| **[Array Digital Infrastructure, Inc.](https://www.arrayinc.com)** | **[Operations Intern](https://jobright.ai/jobs/info/6b36c76e4d43cd23618cf5d4?utm_campaign=1050&utm_source=git)** | United States | Remote | Dec 31 |
 | **[Applied Materials](http://www.appliedmaterials.com)** | **[2027 Summer Facilities Manager Intern - Bachelors (Gloucester, MA)](https://jobright.ai/jobs/info/6b1853f4a54f2b9c74e6656b?utm_campaign=1050&utm_source=git)** | Gloucester, MA, United States | On Site | Dec 31 |
 | **[Hartford HealthCare](https://hartfordhealthcare.org)** | **[Student Intern - Physician Foundation (Per Diem)](https://jobright.ai/jobs/info/6b36737158d1f681241527f8?utm_campaign=1050&utm_source=git)** | Wethersfield, CT, United States | On Site | Dec 31 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Analyst Intern, Financial Crime - Summer 2027 - Multiple Locations](https://jobright.ai/jobs/info/6b1ae770e958dcd034885a0f?utm_campaign=1050&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 31 |
@@ -75,7 +79,7 @@ For a complete list, click the following sortable link below:
 | **[Cascades](http://www.cascades.com)** | **[Logistics Intern](https://jobright.ai/jobs/info/6b1b881723fec64f943f9e8b?utm_campaign=1050&utm_source=git)** | Niagara Falls, NY, United States | On Site | Dec 31 |
 | **[Siemens](https://www.siemens.com)** | **[SkillBridge Internship – Associate Project Manager](https://jobright.ai/jobs/info/6b00d21f2ad6cde5ef24f5f9?utm_campaign=1050&utm_source=git)** | Shoreview, MN, United States | On Site | Dec 31 |
 | **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6ac82301a444ac5d36f87d9e?utm_campaign=1050&utm_source=git)** | North Aurora, IL, United States | On Site | Dec 31 |
-| ↳ | **[MBA Summer Associate Corporate Strategy](https://jobright.ai/jobs/info/6a9a0a34ad752e2ad550384d?utm_campaign=1050&utm_source=git)** | Irving, TX, United States | On Site | Dec 31 |
+| ↳ | **[MBA Summer Associate Corporate Strategy](https://jobright.ai/jobs/info/6a9a07f5ad752e2ad5503729?utm_campaign=1050&utm_source=git)** | Irving, TX, United States | On Site | Dec 31 |
 | **[Orion Services Group](https://orionservicesgroup.com/)** | **[CI Operations Intern - 2027](https://jobright.ai/jobs/info/6afe0a760324c008a17e3bcf?utm_campaign=1050&utm_source=git)** | Boulder, CO, United States | On Site | Dec 31 |
 | **[Virginia Department of Transportation](http://virginiadot.org/)** | **[C0825 - VDOT Business Intern Wage](https://jobright.ai/jobs/info/6b0eecefb92357529f91ef3a?utm_campaign=1050&utm_source=git)** | Bristol, VA, United States | On Site | Dec 31 |
 | **[Rogers Electric](https://www.rogerselectric.com)** | **[Project Management Intern](https://jobright.ai/jobs/info/6b066260a9415d20d51997fd?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 31 |
@@ -101,14 +105,14 @@ For a complete list, click the following sortable link below:
 | **[BGRE](https://bgre.com)** | **[Intern, Logistics](https://jobright.ai/jobs/info/6b0496d6b4933fb9f435f416?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | ↳ | **[Intern, Logistics](https://jobright.ai/jobs/info/6afdc000f3e7976cc61083fe?utm_campaign=1050&utm_source=git)** | Dallas, TX, United States | On Site | Dec 31 |
 | **[Sallie Mae](https://www.salliemae.com)** | **[Process Management Intern](https://jobright.ai/jobs/info/6b1b4cc6e958dcd03488926a?utm_campaign=1050&utm_source=git)** | Newark, DE, United States | Hybrid | Dec 31 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac75835316e89f61e8af62a?utm_campaign=1050&utm_source=git)** | Akron, OH, United States | On Site | Dec 31 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6b119cd1a7230599b17d96c5?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 31 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6b00f6feaf6fea8c089b5bba?utm_campaign=1050&utm_source=git)** | Panama City, Florida, United States | On Site | Dec 31 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ad0115d12303667b98a1dbe?utm_campaign=1050&utm_source=git)** | Davenport, FL, United States | On Site | Dec 31 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6addcd85922de20ce6266?utm_campaign=1050&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 31 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6afc705429e5a8844e6585a3?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 31 |
-| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ad164db3d3a5aa909b3a430?utm_campaign=1050&utm_source=git)** | Orlando, Florida, United States | On Site | Dec 31 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab4b291836baa4813197d3a?utm_campaign=1050&utm_source=git)** | Akron, OH, United States | On Site | Dec 31 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ae29705eb7e8f715a60f1d6?utm_campaign=1050&utm_source=git)** | Davenport, FL, United States | On Site | Dec 31 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ac9521ffcdafb60c6a4be79?utm_campaign=1050&utm_source=git)** | Panama City, Florida, United States | On Site | Dec 31 |
 | ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab4b29c6ee03b57e1d43c45?utm_campaign=1050&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 31 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6c9ac39fd8792cb73c107?utm_campaign=1050&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 31 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ab6c11ed85922de20ce6ac4?utm_campaign=1050&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 31 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6ae4049dd7424a2a828e4c4f?utm_campaign=1050&utm_source=git)** | Orlando, Florida, United States | On Site | Dec 31 |
+| ↳ | **[Summer 2027 Land Intern](https://jobright.ai/jobs/info/6afc705429e5a8844e6585a3?utm_campaign=1050&utm_source=git)** | Tampa, FL, United States | On Site | Dec 31 |
 | **[Nestlé](https://www.nestle.com)** | **[2027 Nespresso Sustainability Internship](https://jobright.ai/jobs/info/6b1a161b35e133e07b9c0c23?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | **[The Manitowoc Company](http://www.manitowoc.com/)** | **[Summer 2027 Intern - Branch Operations](https://jobright.ai/jobs/info/6adfd36b5dc7953215a434d0?utm_campaign=1050&utm_source=git)** | Belle Chasse, LA, United States | On Site | Dec 31 |
 | **[Genmab](https://www.genmab.com)** | **[Medical Affairs: Strategy and Operations Intern](https://jobright.ai/jobs/info/6ae0ef2d829a3bada15f8aeb?utm_campaign=1050&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 31 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Mativ](https://mativ.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6af822074ddfc50167b95c94?utm_campaign=1050&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 31 |
 | ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b21704cf16ddea9fb4bebeb?utm_campaign=1050&utm_source=git)** | Neenah, WI, United States | On Site | Dec 31 |
 | **[Zebra Technologies](https://www.zebra.com)** | **[2027 Summer Internship (US) - Program Management](https://jobright.ai/jobs/info/6ae0fac91f9d9308370a65b5?utm_campaign=1050&utm_source=git)** | Holtsville, NY, United States | Hybrid | Dec 31 |
-| **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - MBA](https://jobright.ai/jobs/info/6afd568d661724f2a358c8ff?utm_campaign=1050&utm_source=git)** | Santa Monica, CA, United States | On Site | Dec 31 |
-| **[Trimble Inc.](https://www.trimble.com/)** | **[Operations Management Intern](https://jobright.ai/jobs/info/6b1a0b96e7b99e06befc37ca?utm_campaign=1050&utm_source=git)** | Dayton, OH, United States | On Site | Dec 31 |
-| ↳ | **[Operations Management Intern](https://jobright.ai/jobs/info/6b1a0b797bf664e5f2a2c6d7?utm_campaign=1050&utm_source=git)** | Dayton, OH, United States | On Site | Dec 31 |
-| ↳ | **[Operations Management Intern](https://jobright.ai/jobs/info/6b1a0b733323ac5e829eb173?utm_campaign=1050&utm_source=git)** | Dayton, OH, United States | On Site | Dec 31 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
