@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Albany Medical Center](http://www.amc.edu/)** | **[Administrative Intern](https://jobright.ai/jobs/info/6b3562404aff1da020ca4de6?utm_campaign=1050&utm_source=git)** | Albany, NY, United States | On Site | Dec 30 |
 | **[Dalio Family Office](https://www.linkedin.com/company/76168755)** | **[Operations & Projects Summer Intern](https://jobright.ai/jobs/info/6b357fd4d57a28677af8871c?utm_campaign=1050&utm_source=git)** | Westport, CT, United States | Hybrid | Dec 30 |
 | ↳ | **[Global Strategic Planning Intern - Summer 2027](https://jobright.ai/jobs/info/6b357df554de026ba79fc216?utm_campaign=1050&utm_source=git)** | Westport, CT, United States | Hybrid | Dec 30 |
 | ↳ | **[Global Real Estate Operations Intern](https://jobright.ai/jobs/info/6b3579d9dc2f7ffbf87d5add?utm_campaign=1050&utm_source=git)** | Westport, CT, United States | On Site | Dec 30 |
@@ -104,8 +105,8 @@ For a complete list, click the following sortable link below:
 | **[Triumph](https://triumph.io)** | **[Continuous Improvement/Project Manager Intern](https://jobright.ai/jobs/info/6b189f5f125a56f8b6ca4ed3?utm_campaign=1050&utm_source=git)** | Dallas, TX, United States | On Site | Dec 30 |
 | **[Women In Science](https://womeninscience.com)** | **[Intern, Clerical Union Undergraduate Year-Round - Hydrodynamic Energy Systems, Onsite](https://jobright.ai/jobs/info/6b34ff7d62dab7b812ede209?utm_campaign=1050&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 30 |
 | **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Safety Internship Program - Bay Area, CA - 2026 - 2027](https://jobright.ai/jobs/info/6b05ec2b460ce5352ae3c9d2?utm_campaign=1050&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 30 |
-| ↳ | **[Internship Program - Tennessee Region 2026 - 2027](https://jobright.ai/jobs/info/6a911abda198864866763d1c?utm_campaign=1050&utm_source=git)** | Chattanooga, TN, United States | On Site | Dec 30 |
 | ↳ | **[Internship Program - Asheville, NC 2026 - 2027](https://jobright.ai/jobs/info/6aaf4c960ebc8fb2313ed9c2?utm_campaign=1050&utm_source=git)** | Asheville, NC, United States | On Site | Dec 30 |
+| ↳ | **[Internship Program - Tennessee Region 2026 - 2027](https://jobright.ai/jobs/info/6a911abda198864866763d1c?utm_campaign=1050&utm_source=git)** | Chattanooga, TN, United States | On Site | Dec 30 |
 | ↳ | **[Internship Program - Charleston, SC - 2026 - 2027](https://jobright.ai/jobs/info/6aaf4c7e0ebc8fb2313ed9bc?utm_campaign=1050&utm_source=git)** | Charleston, SC, United States | On Site | Dec 30 |
 | **[Meta](https://www.meta.com)** | **[Strategic Sourcing Manager, Intern](https://jobright.ai/jobs/info/6b171190cdbb1ec8fa4ab188?utm_campaign=1050&utm_source=git)** | Menlo Park, CA, United States | On Site | Dec 30 |
 | **[AbbVie](https://www.abbvie.com)** | **[2027 Global Knowledge Management & Digital Collaboration Intern](https://jobright.ai/jobs/info/6b1853cccba916cb1a6362a2?utm_campaign=1050&utm_source=git)** | North Chicago, IL, United States | On Site | Dec 30 |
@@ -140,14 +141,12 @@ For a complete list, click the following sortable link below:
 | **[IG Gestion de patrimoine](https://www.ig.ca/fr)** | **[Summer Intern 2027 - Value Delivery Office](https://jobright.ai/jobs/info/6b356f5d54de026ba79fbd00?utm_campaign=1050&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 29 |
 | **[Granite Construction](https://www.graniteconstruction.com)** | **[Strategy and Corporate Development Intern](https://jobright.ai/jobs/info/6b3582a74aff1da020ca5936?utm_campaign=1050&utm_source=git)** | Watsonville, CA, United States | On Site | Dec 29 |
 | **[Gesture](https://gesture.vip)** | **[Logistics Intern – Inventory & Supply Chain Analytics](https://jobright.ai/jobs/info/6b3534d8dc2f7ffbf87d4184?utm_campaign=1050&utm_source=git)** | Denver, CO, United States | On Site | Dec 29 |
-| **[Ervin Cable Construction LLC](http://www.ervincable.com/)** | **[Fleet Intern](https://jobright.ai/jobs/info/6b3536234c09c305ccd91ad8?utm_campaign=1050&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 29 |
-| ↳ | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b35361cdc2f7ffbf87d4230?utm_campaign=1050&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 29 |
+| **[Ervin Cable Construction LLC](http://www.ervincable.com/)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b35361cdc2f7ffbf87d4230?utm_campaign=1050&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 29 |
+| ↳ | **[Fleet Intern](https://jobright.ai/jobs/info/6b3536234c09c305ccd91ad8?utm_campaign=1050&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 29 |
 | **[City of Corona](https://www.coronaca.gov/)** | **[DoW SkillBridge Internship - Administrative Assistant](https://jobright.ai/jobs/info/6a6bd5a2ca1f9338465fcb7c?utm_campaign=1050&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 29 |
 | **[Cintas](https://www.cintas.com)** | **[Intern - Global Supply Chain - Sourcing](https://jobright.ai/jobs/info/6b356eced57a28677af8816a?utm_campaign=1050&utm_source=git)** | Mason, OH, United States | On Site | Dec 29 |
-| **[Albany Medical Center](http://www.amc.edu/)** | **[Administrative Intern](https://jobright.ai/jobs/info/6b3562404aff1da020ca4de6?utm_campaign=1050&utm_source=git)** | Albany, NY, United States | On Site | Dec 29 |
 | **[Cowboy Space Corporation](https://www.cowboyspace.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b343e2acf95b79b8de65ece?utm_campaign=1050&utm_source=git)** | Kent, Washington, United States | On Site | Dec 29 |
 | **[IMG Academy](https://www.imgacademy.com)** | **[Hospitality Summer Operations Intern, Summer 2027](https://jobright.ai/jobs/info/6b24ce7179cb96bfd8bf4adf?utm_campaign=1050&utm_source=git)** | Bradenton, FL, United States | On Site | Dec 29 |
-| **[RS Americas](https://us.rs-online.com/)** | **[Summer Internship Program](https://jobright.ai/jobs/info/6b34280e7705faf5cbe8d414?utm_campaign=1050&utm_source=git)** | Fort Worth, TX 76118, United States | Hybrid | Dec 29 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Operations Program Management Intern III, Summer 2027 (Onsite)](https://jobright.ai/jobs/info/6afcaf7dd86c15318a38d20c?utm_campaign=1050&utm_source=git)** | Greenlawn, NY, United States | On Site | Dec 29 |
 | **[Just Born, Inc.](http://www.justborn.com)** | **[Supply Chain Internship - Summer 2027](https://jobright.ai/jobs/info/6b33f65b266ae79a6dd81999?utm_campaign=1050&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 29 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Operations Program Management Intern III, Summer 2027 (Onsite)](https://jobright.ai/jobs/info/6aa0250bea127c37946952d2?utm_campaign=1050&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Ohnward Bancshares, Inc.](https://www.ohnward.com)** | **[Summer Leadership Intern](https://jobright.ai/jobs/info/6b3439fd8c97ce6de2978dd2?utm_campaign=1050&utm_source=git)** | Maquoketa, IA, United States | On Site | Dec 29 |
 | **[Pompeian](http://pompeian.com)** | **[Supply Chain Intern](https://jobright.ai/jobs/info/6b3439738a2fac6e2201d966?utm_campaign=1050&utm_source=git)** | Baltimore, Maryland, United States | On Site | Dec 29 |
 | **[QTS Data Centers](http://www.qtsdatacenters.com)** | **[Summer 2027 Internship: Procurement and Supply Chain](https://jobright.ai/jobs/info/6aa82280a77a53f5a157778c?utm_campaign=1050&utm_source=git)** | Duluth, GA, United States | On Site | Dec 29 |
+| ↳ | **[Summer 2027 Internship: Procurement and Supply Chain](https://jobright.ai/jobs/info/6b340cd7cf95b79b8de64e7b?utm_campaign=1050&utm_source=git)** | Ashburn, VA, United States | On Site | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
